@@ -1,0 +1,4 @@
+mafft --auto dna_test.fasta > aligned_dna_test.fasta && \
+python3 clean_fasta_test.py aligned_dna_test.fasta > cleaned_dna_test.fasta && \
+trimal -in cleaned_dna_test.fasta -out trimmed_dna_test.fasta -htmlout /dev/null -gt 0.1 && \
+iqtree -s trimmed_dna_test.fasta -nt AUTO -mem 4G -m GTR -bb 1000
