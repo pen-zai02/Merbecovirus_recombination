@@ -1,0 +1,889 @@
+﻿Strain-name,Accession,Length,Host,Sampling Location,Group
+YD13403,MH002342.1,30529,,China,Pipistrellus bat coronavirus HKU5
+BY140568,MN611520.1,30511,Pipistrellus abramus,China,Pipistrellus abramus bat coronavirus HKU5-related
+YD131305,KX442564.1,30498,Hypsugo pulveratus,China,Hypsugo bat coronavirus HKU25
+NL140462,KX442565.1,30497,Hypsugo pulveratus,China,Hypsugo bat coronavirus HKU25
+BY140535,MH002340.1,30494,,China,Pipistrellus bat coronavirus HKU5
+TT03f,EF065510.1,30488,bat,China: Guangdong province,Bat coronavirus HKU5-2
+TT06f,EF065511.1,30488,bat,China: Guangdong province,Bat coronavirus HKU5-3
+TT07f,EF065512.1,30487,bat,China: Guangdong province,Bat coronavirus HKU5-5
+NL13892,MG987420.1,30484,,China,Middle East respiratory syndrome-related coronavirus
+NL140455,MG987421.1,30483,,China,Middle East respiratory syndrome-related coronavirus
+LMH03f,EF065509.1,30482,bat,China: Guangdong province,Pipistrellus bat coronavirus HKU5
+HKU5-1 LMH03f,NC_009020.1,30482,bat,China: Guangdong province,Pipistrellus bat coronavirus HKU5
+EriCoV/H.auritus_27/Italy/2022,PX905642.1,30481,Hemiechinus auritus,Italy,Betacoronavirus erinacei
+BtPa-GD2013,KJ473820.1,30480,Pipistrellus abramus,China,BtPa-BetaCoV/GD2013
+BY140562,MH002341.1,30480,,China,Pipistrellus bat coronavirus HKU5
+B24-268G,PV533968.1,30434,Pipistrellus abramus; male,South Korea,Pipistrellus bat coronavirus HKU5
+"[Unlabeled, see definition] BtVs-BetaCoV/SC2013, complete genome",KJ473821.1,30423,Vespertilio superans,China,BtVs-BetaCoV/SC2013
+WZ_Pi.abramus_betacorona_2,OQ715761.1,30405,Pipistrellus abramus,China: Wenzhou,Pipistrellus bat coronavirus HKU5
+A96,OQ786861.1,30340,,,Merbecovirus sp.
+A100,OQ786859.1,30335,,,Merbecovirus sp.
+A97,OQ786860.1,30326,,,Merbecovirus sp.
+LMH1f,EF065508.1,30316,bat,China: Guangdong province,Bat coronavirus HKU4-4
+BtCoV/133/2005,DQ648794.1,30307,,,Bat coronavirus (BtCoV/133/2005)
+B04f,EF065505.1,30286,bat,China: Guangdong province,Tylonycteris bat coronavirus HKU4
+B05f,EF065506.1,30286,bat,China: Guangdong province,Bat coronavirus HKU4-2
+B07f,EF065507.1,30286,bat,China: Guangdong province,Bat coronavirus HKU4-3
+HKU4-1 B04f,NC_009019.1,30286,bat,China: Guangdong province,Tylonycteris bat coronavirus HKU4
+SZ140324,MH002339.1,30280,,China,Tylonycteris bat coronavirus HKU4
+VsCoV-kj15,LC706863.1,30263,Vespertilio sinensis,Japan,Merbecovirus sp.
+Bat-CoV/P.nathusii/Russia/MOW15-22/2015,ON325306.1,30257,Pipistrellus nathusii,Russia,Middle East respiratory syndrome-related coronavirus
+Camargue_bat_2024_01,PX975258.1,30256,Pipistrellus pipistrellus,France: Camargue,Merbecovirus sp.
+CZ01,MH002337.1,30255,,China,Tylonycteris bat coronavirus HKU4
+CZ07,MH002338.1,30252,,China,Tylonycteris bat coronavirus HKU4
+SM3A,MW218395.1,30248,Tylonycteris pachypus,Hong Kong,Tylonycteris bat coronavirus HKU4
+BtTp-GX2012,KJ473822.1,30247,Tylonycteris pachypus,China,BtTp-BetaCoV/GX2012
+GZ131656,MN611519.1,30224,Tylonycteris pachypus,China,Tylonycteris pachypus bat coronavirus HKU4-related
+A98,OQ786862.1,30215,,,Merbecovirus sp.
+bCoV/Erinaceus/Poland/J64/2021,PP721362.1,30195,Erinaceus europaeus,Poland,Hedgehog coronavirus 1
+ErinaceusCoV/2012-216/GER/2012,KC545386.1,30175,Erinaceus europaeus,Germany,Betacoronavirus Erinaceus/VMC/DEU/2012
+"[Unlabeled, see definition] Hedgehog coronavirus 1, complete genome",MK679660.1,30172,Erinaceus europaeus,United Kingdom,Hedgehog coronavirus 1
+MERS-CoV/KOR/KCDC/001_2018-TSVi,MK129253.1,30150,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+ErinaceusCoV/2012-174/GER/2012,KC545383.1,30148,Erinaceus europaeus,Germany,Betacoronavirus Erinaceus/VMC/DEU/2012
+ErinaceusCoV/2012-174/GER/2012,NC_039207.1,30148,Erinaceus europaeus,Germany,Betacoronavirus Erinaceus/VMC/DEU/2012
+"[Unlabeled, see definition] Mutant Middle East respiratory syndrome-related coronavirus clone MERS-CoV YKC, complete genome",MT361640.1,30136,,,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/NC270-P9/2015,OP654179.1,30131,Camelus dromedarius,Egypt,Middle East respiratory syndrome-related coronavirus
+Munich,KF192507.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Indiana/USA-1_Saudi Arabia_2014,KJ813439.1,30123,Homo sapiens,USA,Middle East respiratory syndrome-related coronavirus
+Florida/USA-2_Saudi Arabia_2014,KJ829365.1,30123,Homo sapiens,USA,Middle East respiratory syndrome-related coronavirus
+Abu Dhabi_UAE_8_2014,KP209306.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Abu Dhabi_UAE_18_2014,KP209307.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Abu Dhabi_UAE_16_2014,KP209308.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Abu Dhabi_UAE_30_2014,KP209309.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Abu Dhabi/Gayathi_UAE_2_2014,KP209310.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Abu Dhabi_UAE_33_2014,KP209311.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Abu Dhabi_UAE_9_2013,KP209312.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Abu Dhabi_UAE_26_2014,KP209313.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Florida/USA-2_Saudi Arabia_2014,KP223131.1,30123,Homo sapiens,USA,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh_KSA_4050_2015,KT026454.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Oman_2285_2013,KT156560.1,30123,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/Oman_2874_2013,KT156561.1,30123,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/Oman_50_2015,KY673148.1,30123,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Camel/Oman_1_2015,KY673149.1,30123,Camel,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/UAE_002_2013,KY581684.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/UAE_004_2013,KY581685.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/UAE_009_2014,KY581686.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/UAE_011_2013,KY581687.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/UAE_011_2014,KY581688.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/UAE_015_2014,KY581689.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/UAE_017_2014,KY581690.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/UAE_023_2014,KY581691.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/UAE_025_2014,KY581692.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/UAE_032_2014,KY581693.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/UAE_X_2014,KY581694.1,30123,Homo sapiens,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE_1B-A_2014,KY581695.1,30123,camel,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE_1H-B_2014,KY581696.1,30123,camel,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE_1H-D_2014,KY581697.1,30123,camel,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE_1H-F_2014,KY581698.1,30123,camel,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE_2B-E_2014,KY581699.1,30123,camel,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE_3B-C_2014,KY581700.1,30123,camel,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B1_2015,MF598594.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B2_2015,MF598595.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B4_2015,MF598596.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B5_2015,MF598597.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B6_2015,MF598598.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B7_2015,MF598599.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B8_2015,MF598600.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B9_2015,MF598601.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B10_2015,MF598602.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B11_2015,MF598603.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B12_2015,MF598604.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B13_2015,MF598605.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B14_2015,MF598606.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B15_2015,MF598607.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B16_2015,MF598608.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B17_2015,MF598609.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B18_2015,MF598610.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B19_2015,MF598611.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B20_2015,MF598612.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B21_2015,MF598613.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B22_2015,MF598614.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B23_2015,MF598615.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B24_2015,MF598616.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B25_2015,MF598617.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B26_2015,MF598618.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B27_2015,MF598619.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B28_2015,MF598620.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B29_2015,MF598621.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B30_2015,MF598622.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B31_2015,MF598623.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B32_2015,MF598624.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B33_2015,MF598625.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B34_2015,MF598626.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B35_2015,MF598627.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B36_2015,MF598628.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B37_2015,MF598629.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B38_2015,MF598630.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B39_2015,MF598631.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B40_2015,MF598632.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B41_2015,MF598633.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B42_2015,MF598634.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B44_2015,MF598635.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B45_2015,MF598636.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B46_2015,MF598637.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B47_2015,MF598638.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B48_2015,MF598639.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B49_2015,MF598640.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B50_2015,MF598641.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B51_2015,MF598642.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B52_2015,MF598643.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B53_2015,MF598644.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B54_2015,MF598645.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B55_2015,MF598646.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B56_2015,MF598647.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B58_2015,MF598648.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B59_2015,MF598649.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B60_2015,MF598650.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B61_2015,MF598651.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B62_2015,MF598652.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B63_2015,MF598653.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B64_2015,MF598654.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B65_2015,MF598655.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B66_2015,MF598656.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B67_2015,MF598657.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B68_2015,MF598658.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B69_2015,MF598659.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B70_2015,MF598660.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B71_2015,MF598661.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B72_2015,MF598662.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B73_2015,MF598663.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B74_2015,MF598664.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B75_2015,MF598665.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B76_2015,MF598666.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B77_2015,MF598667.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B78_2015,MF598668.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B79_2015,MF598669.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B80_2015,MF598670.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B81_2015,MF598671.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B82_2015,MF598672.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B83_2015,MF598673.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B84_2015,MF598674.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B85_2015,MF598675.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B86_2015,MF598676.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B87_2015,MF598677.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B88_2015,MF598678.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B90_2015,MF598679.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B91_2015,MF598680.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B92_2015,MF598681.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B93_2015,MF598682.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B95_2015,MF598683.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B96_2015,MF598684.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B97_2015,MF598685.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B99_2015,MF598686.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B100_2015,MF598687.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B101_2015,MF598688.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B103_2015,MF598690.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B104_2015,MF598691.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B105_2015,MF598692.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B106_2015,MF598693.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B107_2015,MF598694.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B108_2015,MF598695.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B109_2015,MF598696.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B110_2015,MF598697.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B111_2015,MF598698.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414485_W3_2015,MF598699.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414379_W3_2015,MF598700.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414498_W3_2015,MF598701.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414377_W3_2015,MF598702.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414480_W3_2015,MF598703.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414500_W3_2015,MF598704.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414486_W3_2015,MF598705.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_415911_W3_2015,MF598706.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_415915_W3_2015,MF598707.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414492_W3_2015,MF598708.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414485_W4_2015,MF598709.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_417162_W4_2015,MF598710.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414481_W4_2015,MF598711.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414492_W4_2015,MF598712.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414377_W4_2015,MF598713.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414500_W4_2015,MF598714.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_416452_W4_2015,MF598715.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_414486_W4_2015,MF598716.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_417163_W4_2015,MF598717.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_415915_W4_2015,MF598718.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_415911_W4_2015,MF598719.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_416452_W5_2015,MF598720.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_416452_W6_2015,MF598721.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+camel/UAE_415915_W6_2015,MF598722.1,30123,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-7436/2017,MG366880.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-8677/2017,MG366881.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-8683/2017,MG366882.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-10024/2017,MG366883.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-7178/2017,MG912595.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-7373/2017,MG912596.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-7423/2017,MG912597.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-7680/2017,MG912598.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-8667/2017,MG912599.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-8882/2017,MG912600.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-10308/2017,MG912601.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-9614/2017,MG912602.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-9693/2017,MG912603.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-9689/2017,MG912604.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-9835/2017,MG912605.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-9852/2017,MG912606.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-9522/2017,MG912607.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-9730/2017,MG912608.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-7275/2017,MG912609.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-023D1N/2015,MG546330.1,30123,Homo sapiens; cell line Vero p2,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-023D3N/2015,MG546331.1,30123,Homo sapiens; cell line Vero p2,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-008D3N/2015,MH029552.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-201440011858/2014,MK052676.1,30123,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-201440011123/2014,MK039552.1,30123,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-201440011858/2014,MK039553.1,30123,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-18013832/2018,MN723544.1,30123,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry84N/2014,KT368826.1,30122,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/Jd6(b)/2015,KT368860.1,30122,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry136/2015,KT368868.1,30122,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry173/2015,KT368872.1,30122,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry178/2015,KT368874.1,30122,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Taif/T3/2015,KT368880.1,30122,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Taif/T22/2015,KT368883.1,30122,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry63/2015,KT368876.1,30121,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KSA_1725,KT877350.1,30121,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/UAE_B102_2015,MF598689.1,30121,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh_KSA_4050_2015,KT026456.1,30120,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/Jd85/2015,KT368862.1,30120,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/Jd86/2015,KT368863.1,30120,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Taif/T16/2015,KT368882.1,30120,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Taif/T157(b)/2015,KT368890.1,30120,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jeddah-KSA-173RS1101/2017,MN723542.1,30120,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jeddah-KSA-173RS1570/2017,MN723543.1,30120,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+HCoV-EMC,JX869059.2,30119,Homo sapiens,,Human betacoronavirus 2c EMC/2012
+HCoV-EMC,NC_019843.3,30119,Homo sapiens,,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry23N/2014,KT368825.1,30119,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D100/2014,KT368828.1,30119,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D34/2014,KT368830.1,30119,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D42/2014,KT368835.1,30119,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D43(b)/2014,KT368836.1,30119,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/O30/2014,KT368851.1,30119,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/S99/2014,KT368857.1,30119,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Korea/Seoul/SNU1-035/2015,KU308549.1,30119,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+HCoV-EMC,MH306207.1,30119,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+HCoV-EMC,MH454272.1,30119,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+"[Unlabeled, see definition] Sequence 1 from Patent WO2017176596",LP963762.1,30119,,,Middle East respiratory syndrome-related coronavirus
+2362,MH371127.1,30119,,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+2363,MH395139.1,30119,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+2366,MH432120.1,30119,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+"[Unlabeled, see definition] KR 1020220121844-A/79: COMPOSITIONS AND METHODS FOR SIMULTANEOUSLY MODULATING EXPRESSION OF GENES",PE093166.1,30119,,,Middle East respiratory syndrome-related coronavirus
+"[Unlabeled, see definition] JP 2023507501-A/66: COMPOSITIONS AND METHODS FOR SIMULTANEOUSLY MODULATING EXPRESSION OF GENES",PG332753.1,30119,,,Middle East respiratory syndrome-related coronavirus
+"[Unlabeled, see definition] JP 2024529291-A/4: COMPOSITIONS AND METHODS FOR TREATING AND PREVENTING VIRAL INFECTIONS",QP156461.1,30119,,,Middle East respiratory syndrome-related coronavirus
+"[Unlabeled, see definition] JP 2026077677-A/4: METHODS FOR TREATMENT OF CORONAVIRUS INFECTIONS",QW268250.1,30119,,,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D33(b)/2014,KT368829.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D35/2014,KT368831.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D36/2014,KT368832.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D38(b)/2014,KT368833.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D46(b)/2014,KT368838.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D88/2014,KT368843.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/N68(b)/2014,KT368848.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/O24/2014,KT368850.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/S73/2014,KT368854.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/Jd7/2015,KT368861.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/Jd87/2015,KT368864.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry162/2015,KT368871.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry177/2015,KT368873.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry64/2015,KT368877.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Taif/T89/2015,KT368885.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Taif/T91(b)/2015,KT368886.1,30118,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/Seoul/014-2015,KX034093.1,30118,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/Seoul/066-2015,KX034095.1,30118,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/Seoul/080-3-2015,KX034097.1,30118,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/Seoul/177-3-2015,KX034100.1,30118,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+HCoV-EMC,MH013216.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Aseer-KSA-173RS1288/2017,MK462244.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jeddah-KSA-182RS2449/2018,MK462247.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Najran-KSA-182RS2567/2018,MK462248.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-18012493/2018,MK462249.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Najran-KSA-183RS279/2018,MK462250.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Northern-KSA-1847784/2018,MK462251.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Tabuk-KSA-153/2018,MK462252.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-18013832/2018,MK462253.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Qaseem-KSA-18013897/2018,MK462254.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-18014506/2018,MK462256.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Albaha-KSA-0800H/2018,MK483839.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+016,MN120513.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+013,MN120514.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-19001796/2019,MN365232.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-19003852/2019,MN365233.1,30118,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/B8-03,MT226600.1,30118,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/B5/02,MT226601.1,30118,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/211,MT226602.1,30118,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/219,MT226603.1,30118,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/B5-02,MT226604.1,30118,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/227,MT226605.1,30118,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/228,MT226606.1,30118,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/1290,MT226607.1,30118,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+16024_15,MT675260.1,30118,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+Hu/Sohar-Oman-19508/2019,OR987487.1,30118,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/Sohar-Oman-19522/2019,OR987488.1,30118,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/Al Khabourah-Oman-19525/2019,OR987489.1,30118,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/Sohar-Oman-19690/2019,OR987490.1,30118,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/Sur-Oman-19947/2019,OR987491.1,30118,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/Sur-Oman-19992/2019,OR987492.1,30118,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/Sohar-Oman-191011/2019,OR987493.1,30118,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/Sohar-Oman-191133/2019,OR987494.1,30118,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/Sohar-Oman-191224/2019,OR987495.1,30118,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Hu/Sur-Oman-191940/2019,OR987496.1,30118,Homo sapiens,Oman,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_1_2013,KF186567.1,30117,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/Qatar_2_2014,KJ650098.1,30117,Camelus dromedarius,Qatar,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D45/2014,KT368837.1,30117,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D47/2014,KT368839.1,30117,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/O23(b)/2014,KT368849.1,30117,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/O47(b)/2014,KT368852.1,30117,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/S94/2014,KT368856.1,30117,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry79/2015,KT368878.1,30117,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KSA-CAMEL-376,KJ713299.1,30116,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D48/2014,KT368840.1,30116,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D50(b)/2014,KT368842.1,30116,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D92/2014,KT368845.1,30116,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/Jd4/2015,KT368859.1,30116,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/Jd199/2015,KT368867.1,30116,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Taif/T92/2015,KT368887.1,30116,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Taif/T98/2015,KT368888.1,30116,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+2362,MG470650.1,30116,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+EMC/2012,OK573213.1,30116,Homo sapiens,USA: MD,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_17_2013,KF600647.1,30115,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/F13A/2014,KT368824.1,30115,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/N51/2014,KT368846.1,30115,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/S93/2014,KT368855.1,30115,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jeddah-KSA-173RS1101/2017,MK462243.1,30115,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jeddah-KSA-173RS1512/2017,MK462245.1,30115,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jeddah-KSA-173RS1570/2017,MK462246.1,30115,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MA_30,MT576585.1,30115,,,Middle East respiratory syndrome-related coronavirus
+KSA-CAMEL-503,KJ713297.1,30114,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+ChinaGD01,KT006149.2,30114,Homo sapiens,China,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh_KSA_2959_2015,KT026453.1,30114,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh_KSA_2959_2015,KT026455.1,30114,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/401/2014,KT368827.1,30114,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/Jd175/2015,KT368866.1,30114,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Taif/T68/2015,KT368884.1,30114,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_2_2013,KF186566.1,30113,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KSA-CAMEL-505,KJ713295.1,30113,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KSA-CAMEL-378,KJ713296.1,30113,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D40/2014,KT368834.1,30113,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/Jd1(b)/2015,KT368858.1,30113,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry179/2015,KT368875.1,30113,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Taif/T7/2015,KT368881.1,30113,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+NL13845,MG021451.1,30113,,China,Middle East respiratory syndrome-related coronavirus
+NL140422,MG021452.1,30113,,China,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4116/2017,MN654999.1,30113,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4104/2017,MN655009.1,30113,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+England/Qatar/2012,KC667074.1,30112,Homo sapiens,United Kingdom: England,Human betacoronavirus 2c England-Qatar/2012
+Camel/UAE/D511-14,KU242423.1,30112,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE/D469-14,KU242424.1,30112,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2097/2015,MN654971.1,30112,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA1983/2015,MN654973.1,30112,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4047/2017,MN654983.1,30112,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4819,MN654984.1,30112,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4535,MN654990.1,30112,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA1989/2015,MN654991.1,30112,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4586/2018,MN654995.1,30112,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4809,MN654997.1,30112,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4765/2018,MN655001.1,30112,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4554,MN655004.1,30112,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4566/2018,MN655006.1,30112,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/Kenya/M23C07/2019,OK094446.1,30112,,,Middle East respiratory syndrome-related coronavirus
+Camel/Kenya/M23C14/2019,OK094447.1,30112,,,Middle East respiratory syndrome-related coronavirus
+Camel/Kenya/M23C07/2019,OK094448.1,30112,camel,Kenya,Middle East respiratory syndrome-related coronavirus
+Camel/Kenya/M23C02/2019,OK094449.1,30112,camel,Kenya,Middle East respiratory syndrome-related coronavirus
+Camel/Kenya/M23C06/2019,OK094450.1,30112,camel,Kenya,Middle East respiratory syndrome-related coronavirus
+Camel/Kenya/M23C06/2019,OK094451.1,30112,,,Middle East respiratory syndrome-related coronavirus
+Camel/Kenya/M23C14/2019,OK094452.1,30112,camel,Kenya,Middle East respiratory syndrome-related coronavirus
+Camel/Kenya/M23C15/2019,OK094453.1,30112,camel,Kenya,Middle East respiratory syndrome-related coronavirus
+Camel/Kenya/M23C15/2019,OK094454.1,30112,,,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/NC282/2015,OP654178.1,30112,Camelus dromedarius,Egypt,Middle East respiratory syndrome-related coronavirus
+England 1,KC164505.2,30111,Homo sapiens,United Kingdom,Betacoronavirus England 1
+Neoromicia/PML-PHE1/RSA/2011,KC869678.4,30111,Neoromicia capensis,South Africa,Coronavirus Neoromicia/PML-PHE1/RSA/2011
+camel/Riyadh/Ry137/2015,KT368869.1,30111,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/Seoul/050-1-2015,KX034094.1,30111,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+England 1,NC_038294.1,30111,Homo sapiens,United Kingdom,Betacoronavirus England 1
+KSA_1723,MH259486.1,30111,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2407/2016,MN654975.1,30111,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4839,MN654976.1,30111,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA1946,MN654988.1,30111,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2579/2017,MN654989.1,30111,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA4068/2017,MN655005.1,30111,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2696/2017,MN655008.1,30111,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D49/2014,KT368841.1,30110,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/N62(b)/2014,KT368847.1,30110,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry159(b)/2015,KT368870.1,30110,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Taif/T150/2015,KT368889.1,30110,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/Seoul/169-2015,KX034099.1,30110,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+BatCoV_B20-180,ON378807.1,30110,Rhinolophus ferrumequinum,South Korea,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/D90/2014,KT368844.1,30109,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/Jd90/2015,KT368865.1,30109,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_19_2013,KF600632.1,30108,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/KNIH/002_05_2015,KT029139.1,30108,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+camel/Jeddah/S100/2014,KT368853.1,30108,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KNIH/002_05_2015,MK796425.1,30108,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA1948,MN655014.1,30108,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KNIH_002,MT387202.1,30108,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/NC4713/2016,OP712624.1,30108,Camelus dromedarius,Egypt,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/NC4714/2016,OP712625.1,30108,Camelus dromedarius,Egypt,Middle East respiratory syndrome-related coronavirus
+GZ/L165.18/2022,OQ297692.1,30108,Ia io,China,Middle East respiratory syndrome-related coronavirus
+camel/Riyadh/Ry86/2015,KT368879.1,30107,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+D2731.3/14,KT751244.1,30107,dromedary camel,United Arab Emirates: Dubai,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/Seoul/162-1-2015,KX034098.1,30106,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+Merscov/Egypt/Camel/AHRI-FAO-1/2018,MK967708.1,30106,Camel,Egypt,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/Camel/Kenya/HKU-CAC10200/2020,MZ268405.1,30106,Camelus dromedarius,Kenya,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_18_2013,KF600651.1,30105,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KFU-HKU 1,KJ650297.1,30105,dromedary,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Erinaceus/FR/22-3151/2023/complete genome,PQ869634.1,30105,Erinaceus europaeus,France,Hedgehog coronavirus 1
+Hafr-Al-Batin_1_2013,KF600628.1,30104,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+16023_4,MT675256.1,30104,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+D1189.5,MW545527.1,30103,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+D1189.6,MW545528.1,30103,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/Hufuf-KSA-11002/2015,KY688120.1,30102,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Hufuf-KSA-11150/2015,KY688123.1,30102,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Hufuf-KSA-11401/2015,KY688124.1,30102,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/NC283/2015,OP712623.1,30102,Camelus dromedarius,Egypt,Middle East respiratory syndrome-related coronavirus
+D2597.2/14,KX108938.1,30101,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+D1271/15,KX108945.1,30101,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+NRCE-HKU270,KJ477103.2,30101,Camelus dromedarius,Egypt,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2247/2016,MN654992.1,30101,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KFU-HKU 13,KJ650295.1,30100,dromedary,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KFU-HKU 19Dam,KJ650296.1,30099,dromedary,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+D252/15,KX108939.1,30099,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+D374/15,KX108940.1,30099,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+D383/15,KX108941.1,30099,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+D389/15,KX108942.1,30099,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+D1157/15,KX108944.1,30099,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+D1189.1/15,KX108946.1,30099,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+D1164.1/14,KX108937.1,30097,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2689/2017,MN654977.1,30097,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-2345/2015,KR011263.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-2343/2015,KR011264.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-2466/2015,KR011265.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-2049/2015,KR011266.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jeddah-KSA-C20843/2015,KT806044.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jeddah-KSA-C21271/2015,KT806045.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Hufuf-KSA-11002/2015,KT806046.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Khobar-KSA-6736/2015,KT806048.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-3181/2015,KT806049.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-2716/2015,KT806051.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Kharj-KSA-2599/2015,KT806052.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Kharj-KSA-2598/2015,KT806053.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jeddah-KSA-C20860/2015,KT806055.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-201440011123/2014,KT861628.1,30096,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Taif/KSA-7032/2014,KU710264.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-16121/2015,KU851860.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-16120/2015,KU851861.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-16117/2015,KU851862.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-16077/2015,KU851863.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-16098/2015,KU851864.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-11739/2016,KX154684.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-11740/2016,KX154685.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-11898/2016,KX154686.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-11958/2016,KX154687.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-12160/2016,KX154688.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-10208/2016,KX154689.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jeddah-KSA-161RS1146/2016,KX154690.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-12832/2016,KX154691.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-12969/2016,KX154692.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-13127/2016,KX154693.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Artawiyah-KSA-13328/2016,KX154694.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-13798/2016,MG011340.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Qasim-KSA-13922/2016,MG011341.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-14607/2016,MG011343.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-14675/2016,MG011344.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-14949/2016,MG011346.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-14670/2016,MG011347.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-17756/2016,MG011348.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-17382/2016,MG011349.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-16849/2016,MG011350.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-21891/2016,MG011356.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-K17000887/2017,MG011360.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-K17000405/2017,MG011361.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-K37029157/2016,MG011362.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-13984/2016,MG011342.2,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-15385/2016,MG011345.2,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Madinah-KSA-390/2016,MG011351.2,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Qasim-KSA-893/2016,MG011352.2,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-19949/2016,MG011353.2,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-20570/2016,MG011354.2,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-21155/2016,MG011355.2,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-24244/2016,MG011357.2,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-24241/2016,MG011358.2,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-16559/2016,MG011359.2,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-7413/2017,MG366483.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-023D1N/2015,MG520075.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-023D3N/2015,MG520076.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-002D1N/2015,MG757593.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-004D1S/2015,MG757594.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-005D1S/2015,MG757595.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-006D1S/2015,MG757596.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-007D1N/2015,MG757597.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-008D3N/2015,MG757598.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-009D1N/2015,MG757599.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-012D1S/2015,MG757600.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-014D1N/2015,MG757601.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-015D1P/2015,MG757602.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-031D1N/2015,MG757603.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-039D3T/2016,MG757604.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-036D1N/2016,MG757605.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-7696/2017,MH310910.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-10717/2017,MH310911.1,30096,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jordan-N3/2012,KJ614529.1,30094,,,Human betacoronavirus 2c Jordan-N3/2012
+MERS-CoV/Camel/Ethiopia/HKU-CAC9690/2019,MZ268404.1,30094,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Chifra/CAC4752/2017,OP866277.1,30093,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Erinaceus/FR/22-7137/2022/complete genome,PQ869635.1,30092,Erinaceus europaeus,France,Hedgehog coronavirus 1
+MERS-CoV camel/Ethiopia/AAU-EPHI-HKU4458/2017,MG923468.1,30091,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+UAE-Al Ain/12/2016,OQ423283.1,30091,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Qatar3,KF961221.1,30090,Homo sapiens,Qatar,Middle East respiratory syndrome-related coronavirus
+UAE-Al Ain/763/2017,OQ423286.1,30090,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-20140010168/2014,KT861627.1,30089,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+camel/KFU-HKU-I/2017,MN758606.1,30089,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/KFU-HKU-P/2017,MN758607.1,30089,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/KFU-HKU-R/2017,MN758608.1,30089,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/KFU-HKU-K/2017,MN758609.1,30089,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/KFU-HKU-O/2017,MN758610.1,30089,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/KFU-HKU-J/2017,MN758611.1,30089,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/KFU-HKU-M/2017,MN758612.1,30089,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/KFU-HKU-G/2017,MN758613.1,30089,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/KFU-HKU-N/2017,MN758614.1,30089,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+D998/15,KX108943.1,30088,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/Hufuf-KSA-9158/2015,KT806047.1,30087,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Qatar4,KF961222.1,30086,Homo sapiens,Qatar,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Chifra/CAC4753/2017,OP866278.1,30086,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-7344/2017,MH310912.1,30085,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+camel/MERS/Amibara/118/2017,MK564474.1,30085,dromedary,Ethiopia,Middle East respiratory syndrome-related coronavirus
+camel/MERS/Amibara/126/2017,MK564475.1,30085,dromedary,Ethiopia,Middle East respiratory syndrome-related coronavirus
+EjCoV-3,LC706865.1,30085,Eptesicus japonensis,Japan,Merbecovirus sp.
+KSA-CAMEL-363,KJ713298.1,30083,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_2_2012,KF600652.1,30082,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/Seoul/077-2-2015,KX034096.1,30082,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_4_2013,KF186564.1,30081,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Buraidah_1_2013,KF600630.1,30081,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV_England-KSA/1/2018,MH822886.1,30079,Homo sapiens,United Kingdom,Middle East respiratory syndrome-related coronavirus
+KSA_1722,MH259485.1,30079,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_16_2013,KF600644.1,30078,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Akaki/CAC9670/2019,OP866287.1,30078,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Ethiopia/AAU-EPHI-HKU4448/2017,MG923467.1,30077,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_12_2013,KF600627.1,30076,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jeddah-KSA-3RS2702/2015,KU851859.1,30076,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Khobar-KSA-6736/2015,KY688118.1,30075,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Babile/CAC4868/2017,OP866284.1,30074,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+NRCE-HKU270,OP906306.1,30073,Camelus dromedarius,Egypt,Middle East respiratory syndrome-related coronavirus
+Camel/Oman_112_2019,PP086048.1,30072,Camelus dromedarius,Oman,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_15_2013,KF600645.1,30071,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_3_2013,KF186565.1,30069,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/016_06_2015,KT868865.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/023_06_2015,KT868866.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/024_06_2015,KT868867.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/030_06_2015,KT868868.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/031_06_2015,KT868869.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/054_06_2015,KT868871.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/082_06_2015,KT868872.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/085_06_2015,KT868873.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/110_06_2015,KT868874.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/122_06_2015,KT868875.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/148_06_2015,KT868876.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/172_06_2015,KT868877.1,30068,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Akaki/CAC9648/2019,OP866285.1,30068,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/CNUH_SNU/038_06_2015,KT868870.1,30065,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-5767/2017,MH310909.1,30065,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_3_2013,KF600613.1,30064,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jordan_1_2015,KU233363.1,30064,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Gewane/CAC4791/2017,OP866279.1,30064,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Gewane/CAC4802/2017,OP866281.1,30064,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Riyadh_1_2012,KF600612.1,30063,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_21_2013,KF600634.1,30063,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Aseer-KSA-Rs924/2015,KY688119.1,30061,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Hufuf-KSA-11767/2015,KY688122.1,30059,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Bisha_1_2012,KF600620.1,30056,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_9_2013,KJ156869.1,30055,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hafr-Al-Batin_6_2013,KJ156874.1,30055,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Wadi-Ad-Dawasir_1_2013,KJ156881.1,30055,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hafr-Al-Batin_2_2013,KJ156910.1,30055,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_14_2013,KJ156934.1,30055,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_5_2013,KJ156944.1,30055,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Taif_1_2013,KJ156949.1,30055,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa_25_2013,KJ156866.1,30054,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_4_2013,KJ156952.1,30054,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Amibara/CAC4366/2017,OP866274.1,30054,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Hu/Riyadh-KSA-18014504/2018,MK462255.1,30052,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/STM0244/2023,PV239413.1,30051,dromedary camel; male,Egypt,Middle East respiratory syndrome-related coronavirus
+UAE-Al Ain/13/2016,OQ423284.1,30050,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-12641/2015,MF741825.1,30048,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-12642/2015,MF741826.1,30048,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-12688/2015,MF741828.1,30048,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-12716/2015,MF741829.1,30048,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-12764/2015,MF741830.1,30048,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-12856/2015,MF741831.1,30048,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Bat-CoV/H.savii/Italy/206645-40/2011,MG596802.1,30048,Hypsugo savii,Italy,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA3228/2017,MN654994.1,30048,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Chifra/CAC4749/2017,OP866276.1,30048,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Ethiopia/AAU-EPHI-HKU4412/2017,MG923466.1,30047,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+BatCoV/V.murinus/Switzerland/2020,ON325307.1,30047,Vespertilio murinus,Switzerland,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Amibara/CAC4459/2017,OP866275.1,30047,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Hu/Amman-Jordan-13030/2015,MF000458.1,30045,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Amman-Jordan-12716/2015,MF000460.1,30045,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Gewane/CAC4787/2017,OP866280.1,30044,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+England/2/2013,KM015348.1,30042,Homo sapiens,United Kingdom,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Amibara/CAC11179/2019,OP866290.1,30041,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Hu-France - FRA2_130569-2013_Isolate_Sanger,KJ361503.1,30040,Homo sapiens,France,Middle East respiratory syndrome-related coronavirus
+Hu/Hufuf-KSA-11442/2015,KY688121.1,30039,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-12918/2015,MF741837.1,30039,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-13025/2015,MF741833.1,30039,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-13030/2015,MF741834.1,30039,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-13068/2015,MF741835.1,30039,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-13076/2015,MF741836.1,30039,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Bat-CoV/P.khulii/Italy/206645-63/2011,MG596803.1,30039,Pipistrellus kuhlii,Italy,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Akaki/CAC9691/2019,OP866288.1,30036,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+England/3/2013,KM210278.1,30035,Homo sapiens,United Kingdom,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Kenya/C1215/2018,MH734114.1,30033,Camelus dromedarius,Kenya,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Kenya/C1272/2018,MH734115.1,30033,Camelus dromedarius,Kenya,Middle East respiratory syndrome-related coronavirus
+Qatar15,MK280984.2,30033,Homo sapiens,Qatar,Middle East respiratory syndrome-related coronavirus
+llama-passaged-Qatar15,MN507638.1,30033,Lama glama,Qatar,Middle East respiratory syndrome-related coronavirus
+England/4/2013,KM210277.1,30031,Homo sapiens,United Kingdom,Middle East respiratory syndrome-related coronavirus
+Jordan-N3/2012,KC776174.1,30030,Homo sapiens,Jordan,Human betacoronavirus 2c Jordan-N3/2012
+Camel/Ethiopia/Babile/CAC4849/2017,OP866282.1,30030,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+UAE-Al Ain/765/2017,OQ423287.1,30030,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Jordan_1_cultured_2015,KU233364.1,30029,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+16024_16,MT675261.1,30028,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+16024_17,MT675262.1,30027,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Amibara/CAC11202/2019,OP866294.1,30026,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/STM0184/2023,PV239404.1,30026,dromedary camel; male,Egypt,Middle East respiratory syndrome-related coronavirus
+MBC132,PP928422.1,30024,,Spain,Betacoronavirus England 1
+Camel/Ethiopia/Amibara/CAC11175/2019,OP866289.1,30023,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Hu/Amman-Jordan-12918/2015,MF000459.1,30018,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+5-129B,OQ401251.1,30018,Plecotus auritus,United Kingdom,Merbecovirus sp. PaGB01
+MERS-CoV/dromedary camel/Egypt/STM0186/2023,PV239406.1,30017,dromedary camel; male,Egypt,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Babile/CAC4855/2017,OP866283.1,30016,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+KSA_1724,KT877351.1,30010,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2697/2017,MN654974.1,30010,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Akaki/CAC9650/2019,OP866286.1,30010,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Neoromicia/5038,MF593268.1,30009,Neoromicia capensis,South Africa,Middle East respiratory syndrome-related coronavirus
+16023_1,MT675253.1,30009,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+UAE-Al Ain/704/2017,OQ423285.1,30008,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2159/2016,MN654996.1,30006,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA1940,MN655007.1,30006,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jordan_10_2015,KU233362.1,30004,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2408/2016,MN654970.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2196/2016,MN654972.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2199/2016,MN654978.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2108/2016,MN654980.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA1962,MN654981.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2557/2017,MN654982.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA1944,MN654985.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2691/2017,MN654986.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2675/2017,MN654998.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2626/2017,MN655000.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2679/2017,MN655003.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2673/2017,MN655010.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2205/2016,MN655011.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2575,MN655013.1,30004,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2677/2017,MN655002.1,30003,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu/Amman-Jordan-12641/2015,MF000457.1,30001,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2685/2017,MN655012.1,30001,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/STM0199/2023,PV239411.1,30001,dromedary camel; male,Egypt,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2681/2017,MN654979.1,30000,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2687/2017,MN654987.1,30000,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA1950,MN654993.1,30000,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA1954,MN655015.1,30000,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA2117/2016,MN655017.1,29998,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Amibara/CAC11181/2019,OP866291.1,29998,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Amibara/CAC11188/2019,OP866292.1,29998,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/STM0190/2023,PV239408.1,29998,dromedary camel; male,Egypt,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/KNIH/001_05_2015,KT326819.1,29995,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+Camel/Ethiopia/Amibara/CAC11191/2019,OP866293.1,29995,Camelus dromedarius,Ethiopia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/STM0198/2023,PV239410.1,29995,dromedary camel; male,Egypt,Middle East respiratory syndrome-related coronavirus
+MERS-CoV_Riyadh_2016,OL622035.1,29994,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+MERS-CoV_Dammam_2019,OL622036.1,29994,Homo sapiens,Saudi Arabia: Dammam,Middle East respiratory syndrome-related coronavirus
+P6-25_KSA_2023,PP952162.1,29994,Camelus dromedarius,Saudi Arabia: Al Duwadimi,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/STM0191/2023,PV239409.1,29994,dromedary camel; male,Egypt,Middle East respiratory syndrome-related coronavirus
+Al-Hasa-SA1997/2015,MN655016.1,29992,Camelus dromedarius,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+16024_20,MT675265.1,29989,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+P5-10_KSA_2023,PP952163.1,29988,Camelus dromedarius,Saudi Arabia: Jeddah,Middle East respiratory syndrome-related coronavirus
+P5-7_KSA_2023,PP952164.1,29988,Camelus dromedarius,Saudi Arabia: Shaqra,Middle East respiratory syndrome-related coronavirus
+P6-19_KSA_2023,PP952165.1,29988,Camelus dromedarius,Saudi Arabia: Al Duwadimi,Middle East respiratory syndrome-related coronavirus
+P5-3_KSA_2023,PP952166.1,29988,Camelus dromedarius,Saudi Arabia: Shaqra,Middle East respiratory syndrome-related coronavirus
+P5-11_KSA_2023,PP952167.1,29988,Camelus dromedarius,Saudi Arabia: Shaqra,Middle East respiratory syndrome-related coronavirus
+P5-9_KSA_2023,PP952168.1,29988,Camelus dromedarius,Saudi Arabia: Jeddah,Middle East respiratory syndrome-related coronavirus
+P6-70_KSA_2023,PP952169.1,29988,Camelus dromedarius,Saudi Arabia: Al Duwadimi,Middle East respiratory syndrome-related coronavirus
+P6-47_KSA_2023,PP952170.1,29988,Camelus dromedarius,Saudi Arabia: Al Duwadimi,Middle East respiratory syndrome-related coronavirus
+P5-12_KSA_2023,PP952171.1,29988,Camelus dromedarius,Saudi Arabia: Shaqra,Middle East respiratory syndrome-related coronavirus
+C1-P1_KSA_2023,PP952172.1,29988,Camelus dromedarius,Saudi Arabia: Jeddah,Middle East respiratory syndrome-related coronavirus
+H7-P3_KSA_2024,PP952174.1,29988,Camelus dromedarius,Saudi Arabia: Al Riyadh,Middle East respiratory syndrome-related coronavirus
+F10-P3_KSA_2024,PP952175.1,29988,Camelus dromedarius,Saudi Arabia: Al Riyadh,Middle East respiratory syndrome-related coronavirus
+E6-P3_KSA_2024,PP952176.1,29988,Camelus dromedarius,Saudi Arabia: Al Riyadh,Middle East respiratory syndrome-related coronavirus
+E10-P3_KSA_2024,PP952177.1,29988,Camelus dromedarius,Saudi Arabia: Al Riyadh,Middle East respiratory syndrome-related coronavirus
+D9-P3_KSA_2024,PP952178.1,29988,Camelus dromedarius,Saudi Arabia: Al Riyadh,Middle East respiratory syndrome-related coronavirus
+C3-P3_KSA_2024,PP952179.1,29988,Camelus dromedarius,Saudi Arabia: Al Riyadh,Middle East respiratory syndrome-related coronavirus
+A9-P3_KSA_2024,PP952180.1,29988,Camelus dromedarius,Saudi Arabia: Al Riyadh,Middle East respiratory syndrome-related coronavirus
+F8-P3_KSA_2024,PP952181.1,29988,Camelus dromedarius,Saudi Arabia: Al Riyadh,Middle East respiratory syndrome-related coronavirus
+D9-P2_KSA_2024,PP952182.1,29988,Camelus dromedarius,Saudi Arabia: Al Quwayiyah,Middle East respiratory syndrome-related coronavirus
+H1-P2_KSA_2024,PP952183.1,29988,Camelus dromedarius,Saudi Arabia: Al Quwayiyah,Middle East respiratory syndrome-related coronavirus
+D6-P2_KSA_2024,PP952184.1,29988,Camelus dromedarius,Saudi Arabia: Al Quwayiyah,Middle East respiratory syndrome-related coronavirus
+H3-P2_KSA_2024,PP952185.1,29988,Camelus dromedarius,Saudi Arabia: Al Quwayiyah,Middle East respiratory syndrome-related coronavirus
+E9-P2_KSA_2024,PP952186.1,29988,Camelus dromedarius,Saudi Arabia: Al Quwayiyah,Middle East respiratory syndrome-related coronavirus
+G4-P4_KSA_2023,PP952187.1,29988,Camelus dromedarius,Saudi Arabia: Sajir,Middle East respiratory syndrome-related coronavirus
+F6-P4a_KSA_2023,PP952189.1,29988,Camelus dromedarius,Saudi Arabia: Sajir,Middle East respiratory syndrome-related coronavirus
+E7-P4_KSA_2023,PP952191.1,29988,Camelus dromedarius,Saudi Arabia: Sajir,Middle East respiratory syndrome-related coronavirus
+E8-P4_KSA_2023,PP952192.1,29988,Camelus dromedarius,Saudi Arabia: Sajir,Middle East respiratory syndrome-related coronavirus
+C6-P4_KSA_2023,PP952194.1,29988,Camelus dromedarius,Saudi Arabia: Sajir,Middle East respiratory syndrome-related coronavirus
+G5-P4_KSA_2023,PP952196.1,29988,Camelus dromedarius,Saudi Arabia: Sajir,Middle East respiratory syndrome-related coronavirus
+F4-P4_KSA_2023,PP952197.1,29988,Camelus dromedarius,Saudi Arabia: Jeddah,Middle East respiratory syndrome-related coronavirus
+D5-P4_KSA_2023,PP952198.1,29988,Camelus dromedarius,Saudi Arabia: Sajir,Middle East respiratory syndrome-related coronavirus
+H6-P4_KSA_2023,PP952199.1,29988,Camelus dromedarius,Saudi Arabia: Sajir,Middle East respiratory syndrome-related coronavirus
+G3-P2_KSA_2024,PP952200.1,29988,Camelus dromedarius,Saudi Arabia: Al Quwayiyah,Middle East respiratory syndrome-related coronavirus
+H5-P4_KSA_2023,PP952201.1,29988,Camelus dromedarius,Saudi Arabia: Sajir,Middle East respiratory syndrome-related coronavirus
+E3-P2_KSA_2024,PP952202.1,29988,Camelus dromedarius,Saudi Arabia: Al Quwayiyah,Middle East respiratory syndrome-related coronavirus
+025188840901RBS1,PX660034.1,29988,Homo sapiens,France: Lyon,Middle East respiratory syndrome-related coronavirus
+Ej-CoV-3,LC663783.1,29986,Eptesicus japonensis,Japan: Nagano,Merbecovirus sp.
+MERS-CoV/dromedary camel/Egypt/STM0185/2023,PV239405.1,29986,dromedary camel; male,Egypt,Middle East respiratory syndrome-related coronavirus
+D4-P4_KSA_2023,PP952188.1,29985,Camelus dromedarius,Saudi Arabia: Jeddah,Middle East respiratory syndrome-related coronavirus
+D3-P4_KSA_2023,PP952190.1,29985,Camelus dromedarius,Saudi Arabia: Sajir,Middle East respiratory syndrome-related coronavirus
+D1-P4_KSA_2023,PP952193.1,29985,Camelus dromedarius,Saudi Arabia: Sajir,Middle East respiratory syndrome-related coronavirus
+F6-P4b_KSA_2023,PP952195.1,29985,Camelus dromedarius,Saudi Arabia: Al Quwayiyah,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/STM0200/2023,PV239412.1,29985,dromedary camel; male,Egypt,Middle East respiratory syndrome-related coronavirus
+H5-P1_KSA_2023,PP952173.1,29984,Camelus dromedarius,Saudi Arabia: Jeddah,Middle East respiratory syndrome-related coronavirus
+F6,MK907286.1,29951,Erinaceus amurensis,China,Erinaceus hedgehog coronavirus HKU31
+Rs13,MK907287.1,29951,Erinaceus amurensis,China,Erinaceus hedgehog coronavirus HKU31
+MERS-CoV/camel/Egypt/NRCE-NC163/2014,KU740200.1,29949,Camelus dromedarius,Egypt,Middle East respiratory syndrome-related coronavirus
+38655,PQ538789.1,29947,Camelus dromedarius,Kenya,Middle East respiratory syndrome-related coronavirus
+38674,PQ538788.1,29938,Camelus dromedarius,Kenya,Middle East respiratory syndrome-related coronavirus
+ChinaGD01,KT036372.1,29928,Homo sapiens,China,Middle East respiratory syndrome-related coronavirus
+HeB-MO1,OM451213.1,29920,amur hedgehog,China,Erinaceus hedgehog coronavirus HKU31
+HP0033_1G,PV953126.1,29920,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0045_1G,PV953131.1,29920,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0050_1G,PV953133.1,29920,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+Jeddah_C7149/KSA/2014-04-05,KM027255.1,29919,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+HP0018_1G,PV953121.1,29919,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0055_1G,PV953134.1,29919,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+Jeddah_C7569/KSA/2014-04-03,KM027256.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jeddah_C9055/KSA/2014-04-14,KM027259.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_58_2014,MN481964.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_150_2014,MN481965.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_146_2014,MN481966.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_1147_2014,MN481967.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_586_2014,MN481968.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_1340_2014,MN481969.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jeddah_9042_2014,MN481970.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jeddah_9055_2014,MN481971.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jeddah_9278_2014,MN481972.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jeddah_8965_2014,MN481973.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jeddah_9313_2014,MN481974.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jeddah_9289_2014,MN481975.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_167_2014,MN481976.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jeddah_9355_2014,MN481977.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jeddah_10306_2014,MN481978.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_1734_2015,MN481979.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_1735_2015,MN481980.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_1737_2015,MN481981.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_1760_2015,MN481982.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_1758_2015,MN481983.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_1757_2015,MN481984.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_1769_2015,MN481985.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Riyadh_1764_2015,MN481986.1,29918,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+HP0037_1G,PV953129.1,29914,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+NRCE-HKU205,KJ477102.1,29908,camelus dromedarius,Egypt,Middle East respiratory syndrome-related coronavirus
+HP0023_1G,PV953124.1,29908,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0046_1G,PV953117.1,29905,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0047_1G,PV953132.1,29902,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+FRA/UAE,KF745068.1,29901,Homo sapiens,France,Middle East respiratory syndrome-related coronavirus
+HP0011_1G,PV953118.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0012_1G,PV953119.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0016_1G,PV953120.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0022_1G,PV953123.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0024_1G,PV953125.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0034_1G,PV953127.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0035_1G,PV953128.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0058_1G,PV953135.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0059_1G,PV953136.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0060_1G,PV953137.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+16023_3,MT675255.1,29898,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+16023_7,MT675259.1,29898,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+Riyadh_2014KSA_683/KSA/2014,KM027262.1,29896,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KFMC-5,KT121572.1,29896,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KFMC-3,KT121573.1,29896,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KFMC-9,KT121574.1,29896,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KFMC-4,KT121575.1,29896,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KFMC-6,KT121576.1,29896,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KFMC-2,KT121577.1,29896,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+16025_13,MT675269.1,29894,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+Jeddah_1_2013,KJ556336.1,29890,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+HP0020_1G,PV953122.1,29890,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+025192655101,PZ397813.1,29890,Homo sapiens,France: Europe,Middle East respiratory syndrome-related coronavirus
+Hu-France - FRA2_130569-2013_IS_HTS,KJ361501.1,29880,Homo sapiens,France,Middle East respiratory syndrome-related coronavirus
+HP0038_1G,PV953130.1,29880,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+Jeddah_C10306/KSA/2014-04-20,KM027260.1,29874,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+38585,PQ538787.1,29869,Camelus dromedarius,Kenya,Middle East respiratory syndrome-related coronavirus
+HeN-F3,OM451212.1,29858,amur hedgehog,China,Erinaceus hedgehog coronavirus HKU31
+MERS-CoV-Jeddah-Camel-1,KF917527.1,29851,camel,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV-Jeddah-human-1,KF958702.1,29851,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+HP0060_1Y,PV953138.1,29842,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+MERS-Cov/Riyadh-KSA/NGHA_ KAMC_2016,KY689142.1,29837,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KOREA/Seoul/163-2-2015,KT374050.1,29831,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+KOREA/Seoul/163-1-2015,KT374051.1,29831,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+KOREA/Seoul/014-1-2015,KT374052.1,29831,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+KOREA/Seoul/014-2-2015,KT374053.1,29831,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+KOREA/Seoul/035-1-2015,KT374054.1,29831,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+KOREA/Seoul/035-2-2015,KT374055.1,29831,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+KOREA/Seoul/168-1-2015,KT374056.1,29831,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+KOREA/Seoul/168-2-2015,KT374057.1,29831,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+KASCTIGB2,MG280945.1,29827,,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/JC31/Ramtha,MW086534.1,29826,Camelus dromedarius,Jordan,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/JC32/Ramtha,MW086535.1,29825,Camelus dromedarius,Jordan,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/JC44/Ramtha,MW086538.1,29825,Camelus dromedarius,Jordan,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/KOR/2016-001,PV000776.1,29823,Homo sapiens,South Korea,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/JC37/Ramtha,MW086533.1,29819,Camelus dromedarius,Jordan,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/JC33/Ramtha,MW086539.1,29815,Camelus dromedarius,Jordan,Middle East respiratory syndrome-related coronavirus
+KASCTIGB1,MG280944.1,29813,,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Jeddah_C8826/KSA/2014-04-12,KM027258.1,29809,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Makkah_C9355/KSA/Makkah/2014-04-15,KM027261.1,29809,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/THA/CU/17_06_2015,KT225476.2,29809,Homo sapiens,Thailand,Middle East respiratory syndrome-related coronavirus
+BtCoV/16227-9/P.aur/DK/2020,PP883547.1,29802,Plecotus auritus,Denmark: Almindingen,Merbecovirus sp.
+KFMC-1,KT121580.1,29799,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+011/DAB/C8/F<1,MK357908.1,29797,Camelus dromedarius,Kenya,Middle East respiratory syndrome-related coronavirus
+011/LOM/C20/F<1,MK357909.1,29797,Camelus dromedarius,Kenya,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/JC17/Azraq,MW086527.1,29786,Camelus dromedarius,Jordan,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/JC25/Ramtha,MW086528.1,29786,Camelus dromedarius,Jordan,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/JC28/Ramtha,MW086529.1,29786,Camelus dromedarius,Jordan,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/JC27/Ramtha,MW086530.1,29786,Camelus dromedarius,Jordan,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/JC26/Ramtha,MW086531.1,29786,Camelus dromedarius,Jordan,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/JC30/Ramtha,MW086532.1,29786,Camelus dromedarius,Jordan,Middle East respiratory syndrome-related coronavirus
+KFMC-10,KT121578.1,29785,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Hu-France - FRA2_130569-2013_InSpu_Sanger,KJ361502.1,29783,Homo sapiens,France,Middle East respiratory syndrome-related coronavirus
+Hu-France (UAE) - FRA1_1627-2013_BAL_HTS,KJ361499.1,29780,Homo sapiens,France,Middle East respiratory syndrome-related coronavirus
+HP0009_1G,PV953116.1,29777,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+Jeddah_C7770/KSA/2014-04-07,KM027257.1,29774,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+16024_18,MT675263.1,29755,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+KFMC-8,KT121579.1,29751,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+KFMC-7,KT121581.1,29751,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+bCoV/Erinaceus/Poland/J24/2020,PP721361.1,29743,Erinaceus europaeus,Poland,Hedgehog coronavirus 1
+VsCoV-a7,LC706864.1,29736,Vespertilio sinensis,Japan,Merbecovirus sp.
+MERS-CoV camel/Burkina Faso/CIRAD-HKU785/2015,MG923471.1,29721,Camelus dromedarius,Burkina Faso,Middle East respiratory syndrome-related coronavirus
+Hu/Najran-KSA-C20915/2015,KT806054.1,29695,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Nigeria/NS004/2015,MG923472.1,29680,Camelus dromedarius,Nigeria,Middle East respiratory syndrome-related coronavirus
+16023_5,MT675257.1,29675,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+BtCoV/16227-10/P.aur/DK/2020,PP883548.1,29626,Plecotus auritus,Denmark,Merbecovirus sp.
+Hu/Taif/KSA-7032/2014/S530del,KU710265.1,29566,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Camel/UAE/D1164.9/2014,KP719927.1,29559,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE/D1164.10/2014,KP719928.1,29559,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE/D1164.11/2014,KP719929.1,29559,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE/D1164.14/2014,KP719930.1,29559,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE/D1339.2/2014,KP719931.1,29559,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE/D1243.12/2014,KP719932.1,29559,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+Camel/UAE/D1209/2014,KP719933.1,29559,Camelus dromedarius,United Arab Emirates,Middle East respiratory syndrome-related coronavirus
+16023_6,MT675258.1,29545,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+ChinaGD01 variant 2,KT036374.1,29514,Homo sapiens,China,Middle East respiratory syndrome-related coronavirus
+ChinaGD01 variant 1,KT036373.1,29509,Homo sapiens,China,Middle East respiratory syndrome-related coronavirus
+16023_2,MT675254.1,29474,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Nigeria/NV1657/2016,MG923475.1,29462,Camelus dromedarius,Nigeria,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Nigeria/NV1673/2016,MG923478.1,29462,Camelus dromedarius,Nigeria,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Nigeria/NV1787/2016,MG923480.1,29462,Camelus dromedarius,Nigeria,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Nigeria/NV2020/2016,MG923481.1,29462,Camelus dromedarius,Nigeria,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Nigeria/NV2040/2016,MG923477.1,29458,Camelus dromedarius,Nigeria,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Nigeria/NV1989/2016,MG923476.1,29455,Camelus dromedarius,Nigeria,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Nigeria/NV1712/2016,MG923479.1,29455,Camelus dromedarius,Nigeria,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Nigeria/NV1405/2016,MG923474.1,29454,Camelus dromedarius,Nigeria,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Burkina Faso/CIRAD-HKU434/2015,MG923470.1,29423,Camelus dromedarius,Burkina Faso,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Morocco/CIRAD-HKU213/2015,MG923469.1,29421,Camelus dromedarius,Morocco,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Burkina Faso/CIRAD-HKU697/2015,MG923473.1,29374,Camelus dromedarius,Burkina Faso,Middle East respiratory syndrome-related coronavirus
+MERS-CoV/dromedary camel/Egypt/STM0189/2023,PV239407.1,29329,dromedary camel; male,Egypt,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-12662/2015,MF741827.1,29322,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu/Jordan-12964/2015,MF741832.1,29322,Homo sapiens,Jordan,Middle East respiratory syndrome-related coronavirus
+Hu-France (UAE) - FRA1_1627-2013_BAL_Sanger,KJ361500.1,29267,Homo sapiens,France,Middle East respiratory syndrome-related coronavirus
+16024_21,MT675266.1,29200,Homo sapiens,Saudi Arabia: Riyadh,Middle East respiratory syndrome-related coronavirus
+IRF0021_MERS_JOR,OK572989.1,29154,,,Middle East respiratory syndrome-related coronavirus
