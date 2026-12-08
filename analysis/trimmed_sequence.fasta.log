@@ -1,0 +1,169 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    MacbookAir (AVX2, FMA3, 5 GB RAM)
+Command: iqtree -s trimmed_sequence.fasta -nt AUTO -mem 2G -m GTR -bb 1000
+Seed:    529496 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Dec  8 14:53:05 2026
+Kernel:  AVX+FMA - auto-detect threads (6 CPU cores detected)
+
+Reading alignment file trimmed_sequence.fasta ... Fasta format detected
+Reading fasta file: done in 0.166839 secs using 19.61% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.105445 secs using 531.4% CPU
+Alignment has 42 sequences with 31113 columns, 16890 distinct patterns
+21176 parsimony-informative, 763 singleton sites, 9174 constant sites
+                                                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00995803 secs using 544.2% CPU
+   1  Wuhan-Hu-1|NC_045512.2                                     11.16%    failed      0.00%
+   2  A96|OQ786861.1                                              2.63%    failed      0.00%
+   3  A100|OQ786859.1                                             2.64%    failed      0.00%
+   4  5-129B|OQ401251.1                                           3.74%    failed      0.00%
+   5  BtCoV/P.nathusii/NL/2018-403.3|OQ405399.1                   2.88%    failed      0.00%
+   6  EjCoV-3|LC706865.1                                          3.33%    failed      0.00%
+   7  VsCoV-kj15|LC706863.1                                       3.15%    failed      0.00%
+   8  Bat-CoV/P.nathusii/Russia/MOW15-22/2015|ON325306.1          2.99%    failed      0.00%
+   9  B04f|EF065505.1                                             2.66%    failed      0.00%
+  10  BY140568|MN611520.1                                         2.00%    failed      0.00%
+  11  GZ131656|MN611519.1                                         2.86%    failed      0.00%
+  12  SM3A|MW218395.1                                             2.78%    failed      0.00%
+  13  RaTG13|MN996532.2                                          11.24%    failed      0.00%
+  14  England_1|NC_038294.1                                       3.22%    failed      0.00%
+  15  PREDICT/PDF-2180|NC_034440.1                                4.82%    failed      0.01%
+  16  HKU5-1_LMH03f|NC_009020.1                                   2.04%    failed      0.00%
+  17  Tor2|NC_004718.3                                           11.47%    failed      0.00%
+  18  HCoV-EMC|NC_019843.3                                        3.20%    failed      0.00%
+  19  ErinaceusCoV/2012-174/GER/2012|NC_039207.1                  3.42%    failed      0.00%
+  20  F6|MK907286.1                                               3.89%    failed      0.00%
+  21  MERS-CoV_camel/Kenya/C1272/2018|MH734115.1                  3.47%    failed      0.00%
+  22  NL140422|MG021452.1                                         3.29%    failed      3.33%
+  23  MERS-CoV_camel/Burkina_Faso/CIRAD-HKU434/2015|MG923470.1    5.44%    failed      0.00%
+  24  YD131305|KX442564.1                                         2.48%    failed      0.00%
+  25  BtTp-GX2012|KJ473822.1                                      2.78%    failed      0.00%
+  26  BtPa-GD2013|KJ473820.1                                      2.05%    failed      0.00%
+  27  BtVs-BetaCoV/SC2013                                         2.61%    failed      0.00%
+  28  Neoromicia/PML-PHE1/RSA/2011|KC869678.4                     3.31%    passed     19.15%
+  29  Al-Hasa_3_2013|KF186565.1                                   3.36%    failed      0.00%
+  30  Riyadh_5_2013|KJ156944.1                                    3.40%    failed      0.01%
+  31  Wadi-Ad-Dawasir_1_2013|KJ156881.1                           3.40%    failed      0.01%
+  32  ErinaceusCoV/2012-216/GER/2012|KC545386.1                   3.35%    failed      0.00%
+  33  England/Qatar/2012|KC667074.1                               3.22%    failed      0.00%
+  34  Jordan-N3/2012|KC776174.1                                   3.48%    failed      0.00%
+  35  SZ3|AY304486.1                                             11.57%    failed      0.00%
+  36  BtCoV/133/2005|DQ648794.1                                   2.62%    failed      0.00%
+  37  TT07f|EF065512.1                                            2.02%    failed      0.00%
+  38  TT06f|EF065511.1                                            2.01%    failed      0.00%
+  39  TT03f|EF065510.1                                            2.01%    failed      0.00%
+  40  LMH1f|EF065508.1                                            2.56%    failed      0.00%
+  41  B07f|EF065507.1                                             2.66%    failed      0.00%
+  42  B05f|EF065506.1                                             2.66%    failed      0.00%
+****  TOTAL                                                       3.81%  41 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 0.00284004 secs using 594.1% CPU
+Creating fast initial parsimony tree by random order stepwise addition...
+0.048 seconds, parsimony score: 78258 (based on 21939 sites)
+Generating 1000 samples for ultrafast bootstrap (seed: 529496)...
+
+NOTE: 87 MB RAM (0 GB) is required!
+Measuring multi-threading efficiency up to 6 CPU cores
+Increase to 10 rounds for branch lengths
+12 trees examined
+Threads: 1 / Time: 6.414 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -891458
+Threads: 2 / Time: 3.149 sec / Speedup: 2.036 / Efficiency: 102% / LogL: -891458
+Threads: 3 / Time: 3.327 sec / Speedup: 1.928 / Efficiency: 64% / LogL: -891458
+Threads: 4 / Time: 3.019 sec / Speedup: 2.124 / Efficiency: 53% / LogL: -891458
+Threads: 5 / Time: 2.877 sec / Speedup: 2.229 / Efficiency: 45% / LogL: -891458
+Determining AUTO threadcount: done in 18.8035 secs using 261.8% CPU
+BEST NUMBER OF THREADS: 2
+
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -393539.188
+2. Current log-likelihood: -384003.448
+3. Current log-likelihood: -383962.972
+Optimal log-likelihood: -383962.901
+Rate parameters:  A-C: 1.57529  A-G: 3.06969  A-T: 1.73549  C-G: 0.96974  C-T: 4.13644  G-T: 1.00000
+Base frequencies:  A: 0.270  C: 0.193  G: 0.211  T: 0.326
+Parameters optimization took 3 rounds (0.863 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.016871 secs using 199.6% CPU
+Computing ML distances took 0.025536 sec (of wall-clock time) 0.050397 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 7.20024e-05 secs using 256.9% CPU
+Constructing RapidNJ tree: done in 0.000702858 secs using 112% CPU
+Computing RapidNJ tree took 0.005127 sec (of wall-clock time) 0.006066 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -384019.886
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 1.474 second
+Computing log-likelihood of 98 initial trees ... 3.661 seconds
+Current best score: -383919.023
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -383874.842
+Iteration 10 / LogL: -383949.852 / Time: 0h:0m:30s
+Iteration 20 / LogL: -383949.833 / Time: 0h:0m:35s
+Finish initializing candidate tree set (3)
+Current best tree score: -383874.842 / CPU time: 14.720
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -383977.397 / Time: 0h:0m:42s (0h:1m:42s left)
+Iteration 40 / LogL: -383956.517 / Time: 0h:0m:48s (0h:1m:15s left)
+Iteration 50 / LogL: -383898.975 / Time: 0h:0m:54s (0h:0m:56s left)
+Log-likelihood cutoff on original alignment: -384059.964
+Iteration 60 / LogL: -383879.834 / Time: 0h:1m:0s (0h:0m:42s left)
+Iteration 70 / LogL: -383897.875 / Time: 0h:1m:7s (0h:0m:30s left)
+Iteration 80 / LogL: -383952.809 / Time: 0h:1m:14s (0h:0m:19s left)
+Iteration 90 / LogL: -383948.511 / Time: 0h:1m:21s (0h:0m:10s left)
+Iteration 100 / LogL: -383997.794 / Time: 0h:1m:28s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -384059.190
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:1m:29s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -383874.842
+2. Current log-likelihood: -383874.818
+3. Current log-likelihood: -383874.802
+4. Current log-likelihood: -383874.791
+5. Current log-likelihood: -383874.780
+Optimal log-likelihood: -383874.772
+Rate parameters:  A-C: 1.58106  A-G: 3.08327  A-T: 1.73230  C-G: 0.96875  C-T: 4.15350  G-T: 1.00000
+Base frequencies:  A: 0.270  C: 0.193  G: 0.211  T: 0.326
+Parameters optimization took 5 rounds (0.575 sec)
+BEST SCORE FOUND : -383874.772
+Creating bootstrap support values...
+Split supports printed to NEXUS file trimmed_sequence.fasta.splits.nex
+Total tree length: 3.175
+
+Total number of iterations: 102
+CPU time used for tree search: 136.591 sec (0h:2m:16s)
+Wall-clock time used for tree search: 68.558 sec (0h:1m:8s)
+Total CPU time used: 192.911 sec (0h:3m:12s)
+Total wall-clock time used: 90.618 sec (0h:1m:30s)
+
+Computing bootstrap consensus tree...
+Reading input file trimmed_sequence.fasta.splits.nex...
+42 taxa and 103 splits.
+Consensus tree written to trimmed_sequence.fasta.contree
+Reading input trees file trimmed_sequence.fasta.contree
+Log-likelihood of consensus tree: -383875.004
+
+Analysis results written to: 
+  IQ-TREE report:                trimmed_sequence.fasta.iqtree
+  Maximum-likelihood tree:       trimmed_sequence.fasta.treefile
+  Likelihood distances:          trimmed_sequence.fasta.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          trimmed_sequence.fasta.splits.nex
+  Consensus tree:                trimmed_sequence.fasta.contree
+  Screen log file:               trimmed_sequence.fasta.log
+
+Date and Time: Tue Dec  8 14:54:37 2026

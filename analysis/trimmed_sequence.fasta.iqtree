@@ -1,0 +1,292 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: trimmed_sequence.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 529496
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 42 sequences with 31113 nucleotide sites
+Number of constant sites: 9174 (= 29.4861% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 9174 (= 29.4861% of all sites)
+Number of parsimony informative sites: 21176
+Number of distinct site patterns: 16890
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F
+
+Rate parameter R:
+
+  A-C: 1.5811
+  A-G: 3.0833
+  A-T: 1.7323
+  C-G: 0.9688
+  C-T: 4.1535
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2703
+  pi(C) = 0.1927
+  pi(G) = 0.2111
+  pi(T) = 0.326
+
+Rate matrix Q:
+
+  A   -0.9745    0.1953    0.4172     0.362
+  C     0.274    -1.273    0.1311     0.868
+  G    0.5343    0.1196    -0.863     0.209
+  T    0.3002     0.513    0.1353   -0.9485
+
+Model of rate heterogeneity: Uniform
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -383874.7718 (s.e. 1546.5556)
+Unconstrained log-likelihood (without tree): -236127.0771
+Number of free parameters (#branches + #model parameters): 89
+Akaike information criterion (AIC) score: 767927.5436
+Corrected Akaike information criterion (AICc) score: 767928.0600
+Bayesian information criterion (BIC) score: 768670.2825
+
+Total tree length (sum of branch lengths): 3.1752
+Sum of internal branch lengths: 2.2845 (71.9491% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Wuhan-Hu-1|NC_045512.2' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--Wuhan-Hu-1|NC_045512.2
+|
+|                                                    +--A96|OQ786861.1
+|                                                +---| (100)
+|                                                |   +**A100|OQ786859.1
+|                                         +------| (100)
+|                                         |      |                    +--B04f|EF065505.1
+|                                         |      |                 +--| (99)
+|                                         |      |                 |  +--B07f|EF065507.1
+|                                         |      |              +--| (100)
+|                                         |      |              |  +**B05f|EF065506.1
+|                                         |      |           +--| (62)
+|                                         |      |           |  +--SM3A|MW218395.1
+|                                         |      |        +--| (100)
+|                                         |      |        |  +--LMH1f|EF065508.1
+|                                         |      |     +--| (100)
+|                                         |      |     |  +--GZ131656|MN611519.1
+|                                         |      |  +--| (100)
+|                                         |      |  |  +--BtCoV/133/2005|DQ648794.1
+|                                         |      +--| (100)
+|                                         |         +--BtTp-GX2012|KJ473822.1
+|                                     +---| (100)
+|                                     |   |              +--BY140568|MN611520.1
+|                                     |   |           +--| (79)
+|                                     |   |           |  +--BtPa-GD2013|KJ473820.1
+|                                     |   |        +--| (98)
+|                                     |   |        |  |     +**TT07f|EF065512.1
+|                                     |   |        |  |  +--| (94)
+|                                     |   |        |  |  |  +--TT06f|EF065511.1
+|                                     |   |        |  +--| (100)
+|                                     |   |        |     +--TT03f|EF065510.1
+|                                     |   +--------| (100)
+|                                     |            +--HKU5-1_LMH03f|NC_009020.1
+|                                  +--| (89)
+|                                  |  |  +------5-129B|OQ401251.1
+|                                  |  +--| (100)
+|                                  |     |            +--BtCoV/P.nathusii/NL/2018-403.3|OQ405399.1
+|                                  |     |     +------| (100)
+|                                  |     |     |      +--Bat-CoV/P.nathusii/Russia/MOW15-22/2015|ON325306.1
+|                                  |     |  +--| (82)
+|                                  |     |  |  |                     +**England_1|NC_038294.1
+|                                  |     |  |  |                  +--| (100)
+|                                  |     |  |  |                  |  +**England/Qatar/2012|KC667074.1
+|                                  |     |  |  |               +--| (100)
+|                                  |     |  |  |               |  |  +--Riyadh_5_2013|KJ156944.1
+|                                  |     |  |  |               |  +--| (100)
+|                                  |     |  |  |               |     +--Wadi-Ad-Dawasir_1_2013|KJ156881.1
+|                                  |     |  |  |            +--| (100)
+|                                  |     |  |  |            |  +--Al-Hasa_3_2013|KF186565.1
+|                                  |     |  |  |         +--| (100)
+|                                  |     |  |  |         |  |  +--HCoV-EMC|NC_019843.3
+|                                  |     |  |  |         |  +--| (91)
+|                                  |     |  |  |         |     +--Jordan-N3/2012|KC776174.1
+|                                  |     |  |  |     +---| (100)
+|                                  |     |  |  |     |   |  +--MERS-CoV_camel/Kenya/C1272/2018|MH734115.1
+|                                  |     |  |  |     |   +--| (96)
+|                                  |     |  |  |     |      +--MERS-CoV_camel/Burkina_Faso/CIRAD-HKU434/2015|MG923470.1
+|                                  |     |  |  +-----| (100)
+|                                  |     |  |        |  +----PREDICT/PDF-2180|NC_034440.1
+|                                  |     |  |        +--| (100)
+|                                  |     |  |           +--Neoromicia/PML-PHE1/RSA/2011|KC869678.4
+|                                  |     +--| (83)
+|                                  |        |     +--EjCoV-3|LC706865.1
+|                                  |        |  +--| (100)
+|                                  |        |  |  +--NL140422|MG021452.1
+|                                  |        +--| (100)
+|                                  |           |      +--VsCoV-kj15|LC706863.1
+|                                  |           |  +---| (100)
+|                                  |           |  |   +--BtVs-BetaCoV/SC2013
+|                                  |           +--| (100)
+|                                  |              +-----YD131305|KX442564.1
+|    +-----------------------------| (100)
+|    |                             |           +--ErinaceusCoV/2012-174/GER/2012|NC_039207.1
+|    |                             |     +-----| (100)
+|    |                             |     |     +--ErinaceusCoV/2012-216/GER/2012|KC545386.1
+|    |                             +-----| (100)
+|    |                                   +-----F6|MK907286.1
++----| (100)
+|    |     +--Tor2|NC_004718.3
+|    +-----| (100)
+|          +--SZ3|AY304486.1
+|
++--RaTG13|MN996532.2
+
+Tree in newick format:
+
+(Wuhan-Hu-1|NC_045512.2:0.0179270655,((((((A96|OQ786861.1:0.0000644533,A100|OQ786859.1:0.0000029464)100:0.0696015330,(((((((B04f|EF065505.1:0.0000663938,B07f|EF065507.1:0.0000331960)99:0.0000331918,B05f|EF065506.1:0.0000010000)100:0.0029564899,SM3A|MW218395.1:0.0028155180)62:0.0010428566,LMH1f|EF065508.1:0.0031003648)100:0.0137963486,GZ131656|MN611519.1:0.0138532430)100:0.0093969055,BtCoV/133/2005|DQ648794.1:0.0167145767)100:0.0084087057,BtTp-GX2012|KJ473822.1:0.0198310824)100:0.0571797784)100:0.1301386118,(((BY140568|MN611520.1:0.0211105963,BtPa-GD2013|KJ473820.1:0.0212486871)79:0.0047650388,((TT07f|EF065512.1:0.0000010000,TT06f|EF065511.1:0.0001303554)94:0.0000321423,TT03f|EF065510.1:0.0000989743)100:0.0175319860)98:0.0090120868,HKU5-1_LMH03f|NC_009020.1:0.0153646127)100:0.1603989491)100:0.0842619898,(5-129B|OQ401251.1:0.1361515532,(((BtCoV/P.nathusii/NL/2018-403.3|OQ405399.1:0.0203985845,Bat-CoV/P.nathusii/Russia/MOW15-22/2015|ON325306.1:0.0212424941)100:0.1350687370,((((((England_1|NC_038294.1:0.0000010000,England/Qatar/2012|KC667074.1:0.0000010000)100:0.0002694107,(Riyadh_5_2013|KJ156944.1:0.0003979081,Wadi-Ad-Dawasir_1_2013|KJ156881.1:0.0004310185)100:0.0003940078)100:0.0004017593,Al-Hasa_3_2013|KF186565.1:0.0011611094)100:0.0010248941,(HCoV-EMC|NC_019843.3:0.0011609462,Jordan-N3/2012|KC776174.1:0.0012294034)91:0.0003011068)100:0.0006657224,(MERS-CoV_camel/Kenya/C1272/2018|MH734115.1:0.0036900600,MERS-CoV_camel/Burkina_Faso/CIRAD-HKU434/2015|MG923470.1:0.0030275956)96:0.0006015963)100:0.0707736892,(PREDICT/PDF-2180|NC_034440.1:0.0892449879,Neoromicia/PML-PHE1/RSA/2011|KC869678.4:0.0656292203)100:0.0375503164)100:0.1097929731)82:0.0329370047,((EjCoV-3|LC706865.1:0.0494148968,NL140422|MG021452.1:0.0596430320)100:0.0643501215,((VsCoV-kj15|LC706863.1:0.0126679945,BtVs-BetaCoV/SC2013:0.0121336536)100:0.0834337702,YD131305|KX442564.1:0.1125615026)100:0.0330957581)100:0.0529075348)83:0.0333897657)100:0.0467079902)89:0.0525121843,((ErinaceusCoV/2012-174/GER/2012|NC_039207.1:0.0148151931,ErinaceusCoV/2012-216/GER/2012|KC545386.1:0.0159878128)100:0.1070490235,F6|MK907286.1:0.1138621950)100:0.1082521539)100:0.5293880257,(Tor2|NC_004718.3:0.0011335381,SZ3|AY304486.1:0.0008265210)100:0.1166803431)100:0.0986638882,RaTG13|MN996532.2:0.0212151168);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -383875.004444
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--Wuhan-Hu-1|NC_045512.2
+|
+|                                                    +--A96|OQ786861.1
+|                                                +---| (100)
+|                                                |   +--A100|OQ786859.1
+|                                         +------| (100)
+|                                         |      |                    +--B04f|EF065505.1
+|                                         |      |                 +--| (99)
+|                                         |      |                 |  +--B07f|EF065507.1
+|                                         |      |              +--| (100)
+|                                         |      |              |  +--B05f|EF065506.1
+|                                         |      |           +--| (62)
+|                                         |      |           |  +--SM3A|MW218395.1
+|                                         |      |        +--| (100)
+|                                         |      |        |  +--LMH1f|EF065508.1
+|                                         |      |     +--| (100)
+|                                         |      |     |  +--GZ131656|MN611519.1
+|                                         |      |  +--| (100)
+|                                         |      |  |  +--BtCoV/133/2005|DQ648794.1
+|                                         |      +--| (100)
+|                                         |         +--BtTp-GX2012|KJ473822.1
+|                                     +---| (100)
+|                                     |   |              +--BY140568|MN611520.1
+|                                     |   |           +--| (79)
+|                                     |   |           |  +--BtPa-GD2013|KJ473820.1
+|                                     |   |        +--| (98)
+|                                     |   |        |  |     +--TT07f|EF065512.1
+|                                     |   |        |  |  +--| (94)
+|                                     |   |        |  |  |  +--TT06f|EF065511.1
+|                                     |   |        |  +--| (100)
+|                                     |   |        |     +--TT03f|EF065510.1
+|                                     |   +--------| (100)
+|                                     |            +--HKU5-1_LMH03f|NC_009020.1
+|                                  +--| (89)
+|                                  |  |  +------5-129B|OQ401251.1
+|                                  |  +--| (100)
+|                                  |     |            +--BtCoV/P.nathusii/NL/2018-403.3|OQ405399.1
+|                                  |     |     +------| (100)
+|                                  |     |     |      +--Bat-CoV/P.nathusii/Russia/MOW15-22/2015|ON325306.1
+|                                  |     |  +--| (82)
+|                                  |     |  |  |                     +--England_1|NC_038294.1
+|                                  |     |  |  |                  +--| (100)
+|                                  |     |  |  |                  |  +--England/Qatar/2012|KC667074.1
+|                                  |     |  |  |               +--| (100)
+|                                  |     |  |  |               |  |  +--Riyadh_5_2013|KJ156944.1
+|                                  |     |  |  |               |  +--| (100)
+|                                  |     |  |  |               |     +--Wadi-Ad-Dawasir_1_2013|KJ156881.1
+|                                  |     |  |  |            +--| (100)
+|                                  |     |  |  |            |  +--Al-Hasa_3_2013|KF186565.1
+|                                  |     |  |  |         +--| (100)
+|                                  |     |  |  |         |  |  +--HCoV-EMC|NC_019843.3
+|                                  |     |  |  |         |  +--| (91)
+|                                  |     |  |  |         |     +--Jordan-N3/2012|KC776174.1
+|                                  |     |  |  |     +---| (100)
+|                                  |     |  |  |     |   |  +--MERS-CoV_camel/Kenya/C1272/2018|MH734115.1
+|                                  |     |  |  |     |   +--| (96)
+|                                  |     |  |  |     |      +--MERS-CoV_camel/Burkina_Faso/CIRAD-HKU434/2015|MG923470.1
+|                                  |     |  |  +-----| (100)
+|                                  |     |  |        |  +----PREDICT/PDF-2180|NC_034440.1
+|                                  |     |  |        +--| (100)
+|                                  |     |  |           +--Neoromicia/PML-PHE1/RSA/2011|KC869678.4
+|                                  |     +--| (83)
+|                                  |        |     +--EjCoV-3|LC706865.1
+|                                  |        |  +--| (100)
+|                                  |        |  |  +--NL140422|MG021452.1
+|                                  |        +--| (100)
+|                                  |           |      +--VsCoV-kj15|LC706863.1
+|                                  |           |  +---| (100)
+|                                  |           |  |   +--BtVs-BetaCoV/SC2013
+|                                  |           +--| (100)
+|                                  |              +-----YD131305|KX442564.1
+|    +-----------------------------| (100)
+|    |                             |           +--ErinaceusCoV/2012-174/GER/2012|NC_039207.1
+|    |                             |     +-----| (100)
+|    |                             |     |     +--ErinaceusCoV/2012-216/GER/2012|KC545386.1
+|    |                             +-----| (100)
+|    |                                   +-----F6|MK907286.1
++----| (100)
+|    |     +--Tor2|NC_004718.3
+|    +-----| (100)
+|          +--SZ3|AY304486.1
+|
++--RaTG13|MN996532.2
+
+
+Consensus tree in newick format: 
+
+(Wuhan-Hu-1|NC_045512.2:0.0179275415,((((((A96|OQ786861.1:0.0000646297,A100|OQ786859.1:0.0000025865)100:0.0696012627,(((((((B04f|EF065505.1:0.0000663966,B07f|EF065507.1:0.0000331974)99:0.0000331905,B05f|EF065506.1:0.0000029464)100:0.0029562414,SM3A|MW218395.1:0.0028162740)62:0.0010443173,LMH1f|EF065508.1:0.0031006080)100:0.0137961906,GZ131656|MN611519.1:0.0138540015)100:0.0093964059,BtCoV/133/2005|DQ648794.1:0.0167146903)100:0.0084081408,BtTp-GX2012|KJ473822.1:0.0198313175)100:0.0571798270)100:0.1301373499,(((BY140568|MN611520.1:0.0211099935,BtPa-GD2013|KJ473820.1:0.0212478766)79:0.0047651947,((TT07f|EF065512.1:0.0000029464,TT06f|EF065511.1:0.0001303504)94:0.0000321416,TT03f|EF065510.1:0.0000989804)100:0.0175322267)98:0.0090130943,HKU5-1_LMH03f|NC_009020.1:0.0153639235)100:0.1603993033)100:0.0842621937,(5-129B|OQ401251.1:0.1361517158,(((BtCoV/P.nathusii/NL/2018-403.3|OQ405399.1:0.0203981579,Bat-CoV/P.nathusii/Russia/MOW15-22/2015|ON325306.1:0.0212418928)100:0.1350691911,((((((England_1|NC_038294.1:0.0000029464,England/Qatar/2012|KC667074.1:0.0000029464)100:0.0002694086,(Riyadh_5_2013|KJ156944.1:0.0003978959,Wadi-Ad-Dawasir_1_2013|KJ156881.1:0.0004310048)100:0.0003938806)100:0.0004023662,Al-Hasa_3_2013|KF186565.1:0.0011606782)100:0.0010248234,(HCoV-EMC|NC_019843.3:0.0011611034,Jordan-N3/2012|KC776174.1:0.0012294097)91:0.0003009072)100:0.0006660021,(MERS-CoV_camel/Kenya/C1272/2018|MH734115.1:0.0036898488,MERS-CoV_camel/Burkina_Faso/CIRAD-HKU434/2015|MG923470.1:0.0030271793)96:0.0006016116)100:0.0707736895,(PREDICT/PDF-2180|NC_034440.1:0.0892448275,Neoromicia/PML-PHE1/RSA/2011|KC869678.4:0.0656298315)100:0.0375506902)100:0.1097918847)82:0.0329365858,((EjCoV-3|LC706865.1:0.0494142672,NL140422|MG021452.1:0.0596427806)100:0.0643506373,((VsCoV-kj15|LC706863.1:0.0126676584,BtVs-BetaCoV/SC2013:0.0121332873)100:0.0834341612,YD131305|KX442564.1:0.1125610640)100:0.0330965364)100:0.0529081375)83:0.0333896139)100:0.0467105250)89:0.0524848691,((ErinaceusCoV/2012-174/GER/2012|NC_039207.1:0.0148159880,ErinaceusCoV/2012-216/GER/2012|KC545386.1:0.0159869376)100:0.1070488439,F6|MK907286.1:0.1138617326)100:0.1082677901)100:0.5293935154,(Tor2|NC_004718.3:0.0011334274,SZ3|AY304486.1:0.0008265524)100:0.1166649781)100:0.0986724770,RaTG13|MN996532.2:0.0212145928);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t trimmed_sequence.fasta.treefile -m "GTR{1.58106,3.08327,1.7323,0.968751,4.1535}+F{0.270311,0.192654,0.211051,0.325984}" --length 31113
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s trimmed_sequence.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s trimmed_sequence.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec  8 14:54:37 2026
+Total CPU time used: 192.910744 seconds (0h:3m:12s)
+Total wall-clock time used: 91.31480813 seconds (0h:1m:31s)
+
