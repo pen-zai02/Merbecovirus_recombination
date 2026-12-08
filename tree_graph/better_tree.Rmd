@@ -1,0 +1,37 @@
+---
+title: "better_tree"
+output: html_document
+editor_options: 
+  chunk_output_type: console
+---
+
+```{r}
+library(ggtree)
+library(treeio)
+library(ggplot2)
+library(tidytree)
+```
+
+
+```{r}
+tree_nex <- read.beast("E:/HKU/Jarel/my_Merbecovirus_recombination_github/tree_graph/my_colored_tree.nex")
+
+# 1. 清洗序列名称（去掉 | 及后面的 Accession 号）
+tree_nex@phylo$tip.label <- sub("\\|.*$", "", tree_nex@phylo$tip.label)
+
+# 2. 把未上色的默认树枝/文字（NA）统一设为纯黑色 "#000000"
+tree_nex@data$`!color`[is.na(tree_nex@data$`!color`)] <- "#000000"
+
+max_x <- max(ggtree(tree_nex)$data$x, na.rm = TRUE)
+
+# 3. 树枝和文字共用同一个 `!color`，实现颜色完全同步
+p <- ggtree(tree_nex, aes(color = I(`!color`)), linewidth = 0.6) +
+  geom_tiplab(aes(color = I(`!color`)), size = 2.6, offset = 0.005) +
+  geom_nodelab(aes(label = label, subset = !is.na(branch.length) & branch.length > 0.002),
+               color = "#222222", size = 2.2, hjust = 1.2, vjust = -0.4) +
+  geom_treescale(x = 0.05, y = 1.5, width = 0.1, fontsize = 2.8, linesize = 0.6) +
+  xlim(0, max_x * 1.45)
+
+print(p)
+```
+

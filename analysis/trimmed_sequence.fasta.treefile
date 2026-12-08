@@ -1,1 +1,144 @@
-(Wuhan-Hu-1|NC_045512.2:0.0179270655,((((((A96|OQ786861.1:0.0000644533,A100|OQ786859.1:0.0000029464)100:0.0696015330,(((((((B04f|EF065505.1:0.0000663938,B07f|EF065507.1:0.0000331960)99:0.0000331918,B05f|EF065506.1:0.0000010000)100:0.0029564899,SM3A|MW218395.1:0.0028155180)62:0.0010428566,LMH1f|EF065508.1:0.0031003648)100:0.0137963486,GZ131656|MN611519.1:0.0138532430)100:0.0093969055,BtCoV/133/2005|DQ648794.1:0.0167145767)100:0.0084087057,BtTp-GX2012|KJ473822.1:0.0198310824)100:0.0571797784)100:0.1301386118,(((BY140568|MN611520.1:0.0211105963,BtPa-GD2013|KJ473820.1:0.0212486871)79:0.0047650388,((TT07f|EF065512.1:0.0000010000,TT06f|EF065511.1:0.0001303554)94:0.0000321423,TT03f|EF065510.1:0.0000989743)100:0.0175319860)98:0.0090120868,HKU5-1_LMH03f|NC_009020.1:0.0153646127)100:0.1603989491)100:0.0842619898,(5-129B|OQ401251.1:0.1361515532,(((BtCoV/P.nathusii/NL/2018-403.3|OQ405399.1:0.0203985845,Bat-CoV/P.nathusii/Russia/MOW15-22/2015|ON325306.1:0.0212424941)100:0.1350687370,((((((England_1|NC_038294.1:0.0000010000,England/Qatar/2012|KC667074.1:0.0000010000)100:0.0002694107,(Riyadh_5_2013|KJ156944.1:0.0003979081,Wadi-Ad-Dawasir_1_2013|KJ156881.1:0.0004310185)100:0.0003940078)100:0.0004017593,Al-Hasa_3_2013|KF186565.1:0.0011611094)100:0.0010248941,(HCoV-EMC|NC_019843.3:0.0011609462,Jordan-N3/2012|KC776174.1:0.0012294034)91:0.0003011068)100:0.0006657224,(MERS-CoV_camel/Kenya/C1272/2018|MH734115.1:0.0036900600,MERS-CoV_camel/Burkina_Faso/CIRAD-HKU434/2015|MG923470.1:0.0030275956)96:0.0006015963)100:0.0707736892,(PREDICT/PDF-2180|NC_034440.1:0.0892449879,Neoromicia/PML-PHE1/RSA/2011|KC869678.4:0.0656292203)100:0.0375503164)100:0.1097929731)82:0.0329370047,((EjCoV-3|LC706865.1:0.0494148968,NL140422|MG021452.1:0.0596430320)100:0.0643501215,((VsCoV-kj15|LC706863.1:0.0126679945,BtVs-BetaCoV/SC2013:0.0121336536)100:0.0834337702,YD131305|KX442564.1:0.1125615026)100:0.0330957581)100:0.0529075348)83:0.0333897657)100:0.0467079902)89:0.0525121843,((ErinaceusCoV/2012-174/GER/2012|NC_039207.1:0.0148151931,ErinaceusCoV/2012-216/GER/2012|KC545386.1:0.0159878128)100:0.1070490235,F6|MK907286.1:0.1138621950)100:0.1082521539)100:0.5293880257,(Tor2|NC_004718.3:0.0011335381,SZ3|AY304486.1:0.0008265210)100:0.1166803431)100:0.0986638882,RaTG13|MN996532.2:0.0212151168);
+#NEXUS
+begin taxa;
+	dimensions ntax=42;
+	taxlabels
+	'5-129B|OQ401251.1'
+	'A100|OQ786859.1'[&!color=#000000]
+	'A96|OQ786861.1'[&!color=#000000]
+	'Al-Hasa_3_2013|KF186565.1'[&!color=#009999]
+	'B04f|EF065505.1'[&!color=#000000]
+	'B05f|EF065506.1'[&!color=#000000]
+	'B07f|EF065507.1'[&!color=#000000]
+	'BY140568|MN611520.1'
+	'Bat-CoV/P.nathusii/Russia/MOW15-22/2015|ON325306.1'[&!color=#ff3333]
+	'BtCoV/133/2005|DQ648794.1'[&!color=#000000]
+	'BtCoV/P.nathusii/NL/2018-403.3|OQ405399.1'[&!color=#ff3333]
+	'BtPa-GD2013|KJ473820.1'
+	'BtTp-GX2012|KJ473822.1'[&!color=#000000]
+	'BtVs-BetaCoV/SC2013'[&!color=#ff9900]
+	'EjCoV-3|LC706865.1'[&!color=#ff9900]
+	'England/Qatar/2012|KC667074.1'[&!color=#009999]
+	'England_1|NC_038294.1'[&!color=#009999]
+	'ErinaceusCoV/2012-174/GER/2012|NC_039207.1'
+	'ErinaceusCoV/2012-216/GER/2012|KC545386.1'
+	'F6|MK907286.1'
+	'GZ131656|MN611519.1'[&!color=#000000]
+	'HCoV-EMC|NC_019843.3'[&!color=#009999]
+	'HKU5-1_LMH03f|NC_009020.1'
+	'Jordan-N3/2012|KC776174.1'[&!color=#009999]
+	'LMH1f|EF065508.1'[&!color=#000000]
+	'MERS-CoV_camel/Burkina_Faso/CIRAD-HKU434/2015|MG923470.1'[&!color=#009999]
+	'MERS-CoV_camel/Kenya/C1272/2018|MH734115.1'[&!color=#009999]
+	'NL140422|MG021452.1'[&!color=#ff9900]
+	'Neoromicia/PML-PHE1/RSA/2011|KC869678.4'[&!color=#ff33cc]
+	'PREDICT/PDF-2180|NC_034440.1'[&!color=#990099]
+	'RaTG13|MN996532.2'
+	'Riyadh_5_2013|KJ156944.1'[&!color=#009999]
+	'SM3A|MW218395.1'[&!color=#000000]
+	'SZ3|AY304486.1'
+	'TT03f|EF065510.1'
+	'TT06f|EF065511.1'
+	'TT07f|EF065512.1'
+	'Tor2|NC_004718.3'
+	'VsCoV-kj15|LC706863.1'[&!color=#ff9900]
+	'Wadi-Ad-Dawasir_1_2013|KJ156881.1'[&!color=#009999]
+	'Wuhan-Hu-1|NC_045512.2'
+	'YD131305|KX442564.1'[&!color=#ff9900]
+;
+end;
+
+begin trees;
+	tree tree_1 = [&R] ('Wuhan-Hu-1|NC_045512.2'[&!color=#999999]:0.017927,(((((('A96|OQ786861.1'[&!color=#00ccff]:6.4E-5,'A100|OQ786859.1'[&!color=#00ccff]:3.0E-6)[&label=100,!color=#00ccff]:0.069602,((((((('B04f|EF065505.1'[&!color=#009999]:6.6E-5,'B07f|EF065507.1'[&!color=#009999]:3.3E-5)[&label=99,!color=#009999]:3.3E-5,'B05f|EF065506.1'[&!color=#009999]:1.0E-6)[&label=100,!color=#009999]:0.002956,'SM3A|MW218395.1'[&!color=#009999]:0.002816)[&label=62,!color=#009999]:0.001043,'LMH1f|EF065508.1'[&!color=#009999]:0.0031)[&label=100,!color=#009999]:0.013796,'GZ131656|MN611519.1'[&!color=#009999]:0.013853)[&label=100,!color=#009999]:0.009397,'BtCoV/133/2005|DQ648794.1'[&!color=#009999]:0.016715)[&label=100,!color=#009999]:0.008409,'BtTp-GX2012|KJ473822.1'[&!color=#009999]:0.019831)[&label=100,!color=#009999]:0.05718)[&label=100]:0.130139,((('BY140568|MN611520.1'[&!color=#cc0000]:0.021111,'BtPa-GD2013|KJ473820.1'[&!color=#cc0000]:0.021249)[&label=79,!color=#cc0000]:0.004765,(('TT07f|EF065512.1'[&!color=#cc0000]:1.0E-6,'TT06f|EF065511.1'[&!color=#cc0000]:1.3E-4)[&label=94,!color=#cc0000]:3.2E-5,'TT03f|EF065510.1'[&!color=#cc0000]:9.9E-5)[&label=100,!color=#cc0000]:0.017532)[&label=98,!color=#cc0000]:0.009012,'HKU5-1_LMH03f|NC_009020.1'[&!color=#cc0000]:0.015365)[&label=100,!color=#cc0000]:0.160399)[&label=100]:0.084262,('5-129B|OQ401251.1'[&!color=#996600]:0.136152,((('BtCoV/P.nathusii/NL/2018-403.3|OQ405399.1'[&!color=#ff6633]:0.020399,'Bat-CoV/P.nathusii/Russia/MOW15-22/2015|ON325306.1'[&!color=#ff6633]:0.021242)[&label=100,!color=#ff6633]:0.135069,(((((('England_1|NC_038294.1'[&!color=#009999]:1.0E-6,'England/Qatar/2012|KC667074.1'[&!color=#009999]:1.0E-6)[&label=100,!color=#009999]:2.69E-4,('Riyadh_5_2013|KJ156944.1'[&!color=#009999]:3.98E-4,'Wadi-Ad-Dawasir_1_2013|KJ156881.1'[&!color=#009999]:4.31E-4)[&label=100,!color=#009999]:3.94E-4)[&label=100,!color=#009999]:4.02E-4,'Al-Hasa_3_2013|KF186565.1'[&!color=#009999]:0.001161)[&label=100,!color=#009999]:0.001025,('HCoV-EMC|NC_019843.3'[&!color=#009999]:0.001161,'Jordan-N3/2012|KC776174.1'[&!color=#009999]:0.001229)[&label=91,!color=#009999]:3.01E-4)[&label=100,!color=#009999]:6.66E-4,('MERS-CoV_camel/Kenya/C1272/2018|MH734115.1'[&!color=#009999]:0.00369,'MERS-CoV_camel/Burkina_Faso/CIRAD-HKU434/2015|MG923470.1'[&!color=#009999]:0.003028)[&label=96,!color=#009999]:6.02E-4)[&label=100,!color=#009999]:0.070774,('PREDICT/PDF-2180|NC_034440.1'[&!color=#990099]:0.089245,'Neoromicia/PML-PHE1/RSA/2011|KC869678.4'[&!color=#ff00cc]:0.065629)[&label=100]:0.03755)[&label=100]:0.109793)[&label=82]:0.032937,(('EjCoV-3|LC706865.1'[&!color=#ff9933]:0.049415,'NL140422|MG021452.1'[&!color=#ff9933]:0.059643)[&label=100,!color=#ff9933]:0.06435,(('VsCoV-kj15|LC706863.1'[&!color=#ff9933]:0.012668,'BtVs-BetaCoV/SC2013'[&!color=#ff9933]:0.012134)[&label=100,!color=#ff9933]:0.083434,'YD131305|KX442564.1'[&!color=#ff9933]:0.112562)[&label=100,!color=#ff9933]:0.033096)[&label=100,!color=#ff9933]:0.052908)[&label=83]:0.03339)[&label=100]:0.046708)[&label=89]:0.052512,(('ErinaceusCoV/2012-174/GER/2012|NC_039207.1'[&!color=#cccc00]:0.014815,'ErinaceusCoV/2012-216/GER/2012|KC545386.1'[&!color=#cccc00]:0.015988)[&label=100,!color=#cccc00]:0.107049,'F6|MK907286.1'[&!color=#cccc00]:0.113862)[&label=100,!color=#cccc00]:0.108252)[&label=100,!color=#999999]:0.529388,('Tor2|NC_004718.3'[&!color=#999999]:0.001134,'SZ3|AY304486.1'[&!color=#999999]:8.27E-4)[&label=100,!color=#999999]:0.11668)[&label=100,!color=#999999]:0.098664,'RaTG13|MN996532.2'[&!color=#999999]:0.021215);
+end;
+
+begin figtree;
+	set appearance.backgroundColorAttribute="Default";
+	set appearance.backgroundColour=#ffffff;
+	set appearance.branchColorAttribute="User selection";
+	set appearance.branchColorGradient=false;
+	set appearance.branchLineWidth=1.0;
+	set appearance.branchMinLineWidth=0.0;
+	set appearance.branchWidthAttribute="Fixed";
+	set appearance.foregroundColour=#000000;
+	set appearance.hilightingGradient=false;
+	set appearance.selectionColour=#2d3680;
+	set branchLabels.colorAttribute="User selection";
+	set branchLabels.displayAttribute="Branch times";
+	set branchLabels.fontName="sansserif";
+	set branchLabels.fontSize=8;
+	set branchLabels.fontStyle=0;
+	set branchLabels.isShown=false;
+	set branchLabels.significantDigits=4;
+	set layout.expansion=302;
+	set layout.layoutType="RECTILINEAR";
+	set layout.zoom=0;
+	set legend.attribute="label";
+	set legend.fontSize=10.0;
+	set legend.isShown=false;
+	set legend.significantDigits=4;
+	set nodeBars.barWidth=4.0;
+	set nodeBars.displayAttribute=null;
+	set nodeBars.isShown=false;
+	set nodeLabels.colorAttribute="User selection";
+	set nodeLabels.displayAttribute="label";
+	set nodeLabels.fontName="sansserif";
+	set nodeLabels.fontSize=11;
+	set nodeLabels.fontStyle=0;
+	set nodeLabels.isShown=true;
+	set nodeLabels.significantDigits=4;
+	set nodeShapeExternal.colourAttribute="User selection";
+	set nodeShapeExternal.isShown=false;
+	set nodeShapeExternal.minSize=10.0;
+	set nodeShapeExternal.scaleType=Width;
+	set nodeShapeExternal.shapeType=Circle;
+	set nodeShapeExternal.size=4.0;
+	set nodeShapeExternal.sizeAttribute="Fixed";
+	set nodeShapeInternal.colourAttribute="User selection";
+	set nodeShapeInternal.isShown=false;
+	set nodeShapeInternal.minSize=10.0;
+	set nodeShapeInternal.scaleType=Width;
+	set nodeShapeInternal.shapeType=Circle;
+	set nodeShapeInternal.size=4.0;
+	set nodeShapeInternal.sizeAttribute="Fixed";
+	set polarLayout.alignTipLabels=false;
+	set polarLayout.angularRange=0;
+	set polarLayout.rootAngle=0;
+	set polarLayout.rootLength=100;
+	set polarLayout.showRoot=true;
+	set radialLayout.spread=0.0;
+	set rectilinearLayout.alignTipLabels=true;
+	set rectilinearLayout.curvature=0;
+	set rectilinearLayout.rootLength=100;
+	set scale.offsetAge=0.0;
+	set scale.rootAge=1.0;
+	set scale.scaleFactor=1.0;
+	set scale.scaleRoot=false;
+	set scaleAxis.automaticScale=true;
+	set scaleAxis.fontSize=8.0;
+	set scaleAxis.isShown=false;
+	set scaleAxis.lineWidth=1.0;
+	set scaleAxis.majorTicks=1.0;
+	set scaleAxis.minorTicks=0.5;
+	set scaleAxis.origin=0.0;
+	set scaleAxis.reverseAxis=false;
+	set scaleAxis.showGrid=true;
+	set scaleBar.automaticScale=true;
+	set scaleBar.fontSize=10.0;
+	set scaleBar.isShown=true;
+	set scaleBar.lineWidth=1.0;
+	set scaleBar.scaleRange=0.0;
+	set tipLabels.colorAttribute="User selection";
+	set tipLabels.displayAttribute="Names";
+	set tipLabels.fontName="sansserif";
+	set tipLabels.fontSize=15;
+	set tipLabels.fontStyle=0;
+	set tipLabels.isShown=true;
+	set tipLabels.significantDigits=4;
+	set trees.order=true;
+	set trees.orderType="increasing";
+	set trees.rooting=true;
+	set trees.rootingType="User Selection";
+	set trees.transform=false;
+	set trees.transformType="cladogram";
+end;
+
