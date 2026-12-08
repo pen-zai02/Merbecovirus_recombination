@@ -1,4 +1,12 @@
+For XML:
+
 (Merbecovirus OR Middle East respiratory syndrome-related coronavirus OR Tylonycteris bat coronavirus HKU4 OR Bat MERS-like coronavirus OR Pipistrellus bat coronavirus HKU5 OR Merbecovirus sp. OR Hedgehog coronavirus 1 OR Erinaceus hedgehog coronavirus HKU31 OR Hypsugo bat coronavirus HKU25 OR Pipistrellus abramus bat coronavirus HKU5-related OR Tylonycteris pachypus bat coronavirus HKU4-related OR Merbecovirus sp. PaGB01 OR Betacoronavirus sp. isolate BtCoV/P.nathusii/NL/2018-403.3 OR Bat coronavirus isolate PREDICT/PDF-2180) AND 29000:40000[SLEN]
+
+(Merbecovirus OR Middle East respiratory syndrome-related coronavirus OR Tylonycteris bat coronavirus HKU4 OR Bat MERS-like coronavirus OR Pipistrellus bat coronavirus HKU5 OR Merbecovirus sp. OR Hedgehog coronavirus 1 OR Erinaceus hedgehog coronavirus HKU31 OR Hypsugo bat coronavirus HKU25 OR Pipistrellus abramus bat coronavirus HKU5-related OR Tylonycteris pachypus bat coronavirus HKU4-related OR Merbecovirus sp. PaGB01 OR Betacoronavirus sp. isolate BtCoV/P.nathusii/NL/2018-403.3 OR Bat coronavirus isolate PREDICT/PDF-2180 OR AY304486.1 OR MN996532.2 OR NC_004718.3 OR NC_045512.2) AND 29000:40000[SLEN]
+
+For FASTA
+
+NC_019843.3 OR KC776174.1 OR KJ156881.1 OR KJ156944.1 OR KF186565.1 OR NC_038294.1 OR KC667074.1 OR MG923470.1 OR MH734115.1 OR KC869678.4 OR NC_034440.1 OR OQ405399.1 OR ON325306.1 OR KJ473821.1 OR KX442564.1 OR LC706863.1 OR LC706865.1 OR MG021452.1 OR OQ401251.1 OR NC_009020.1 OR EF065510.1 OR EF065511.1 OR EF065512.1 OR KJ473820.1 OR MN611520.1 OR MW218395.1 OR MN611519.1 OR DQ648794.1 OR EF065505.1 OR EF065506.1 OR EF065507.1 OR EF065508.1 OR KJ473822.1 OR OQ786861.1 OR OQ786859.1 OR NC_039207.1 OR KC545386.1 OR MK907286.1 OR AY304486.1 OR NC_004718.3 OR NC_045512.2 OR MN996532.2
 
 
 DO NOT use quotes or [Organism]

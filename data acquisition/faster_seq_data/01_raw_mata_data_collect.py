@@ -3,7 +3,7 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 
 # 1. Set folder path and file name (replace with your actual XML file name)
-folder_path = Path(r"E:\HKU\Jarel\faster_seq_data")
+folder_path = Path(r"E:\HKU\Jarel\my_Merbecovirus_recombination_github\data acquisition\faster_seq_data")
 xml_filename = "sequence.gbc.xml" 
 
 xml_file = folder_path / xml_filename
