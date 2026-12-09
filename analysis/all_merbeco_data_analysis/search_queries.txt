@@ -1,0 +1,11 @@
+For XML:
+
+
+(Merbecovirus OR Middle East respiratory syndrome-related coronavirus OR Tylonycteris bat coronavirus HKU4 OR Bat MERS-like coronavirus OR Pipistrellus bat coronavirus HKU5 OR Merbecovirus sp. OR Hedgehog coronavirus 1 OR Erinaceus hedgehog coronavirus HKU31 OR Hypsugo bat coronavirus HKU25 OR Pipistrellus abramus bat coronavirus HKU5-related OR Tylonycteris pachypus bat coronavirus HKU4-related OR Merbecovirus sp. PaGB01 OR Betacoronavirus sp. isolate BtCoV/P.nathusii/NL/2018-403.3 OR Bat coronavirus isolate PREDICT/PDF-2180 OR AY304486.1 OR MN996532.2 OR NC_004718.3 OR NC_045512.2) AND 29000:40000[SLEN]
+
+For FASTA
+
+(Merbecovirus OR Middle East respiratory syndrome-related coronavirus OR Tylonycteris bat coronavirus HKU4 OR Bat MERS-like coronavirus OR Pipistrellus bat coronavirus HKU5 OR Merbecovirus sp. OR Hedgehog coronavirus 1 OR Erinaceus hedgehog coronavirus HKU31 OR Hypsugo bat coronavirus HKU25 OR Pipistrellus abramus bat coronavirus HKU5-related OR Tylonycteris pachypus bat coronavirus HKU4-related OR Merbecovirus sp. PaGB01 OR Betacoronavirus sp. isolate BtCoV/P.nathusii/NL/2018-403.3 OR Bat coronavirus isolate PREDICT/PDF-2180 OR AY304486.1 OR MN996532.2 OR NC_004718.3 OR NC_045512.2) AND 29000:40000[SLEN]
+
+
+DO NOT use quotes or [Organism]

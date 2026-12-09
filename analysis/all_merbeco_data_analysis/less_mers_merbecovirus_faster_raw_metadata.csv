@@ -1,0 +1,99 @@
+Strain-name,Accession,Length,Host,Sampling Location,Group
+BtCoV/P.nathusii/NL/2018-403.3,OQ405399.1,30337,Pipistrellus nathusii,Netherlands,Betacoronavirus sp.
+PREDICT/PDF-2180,NC_034440.1,29642,Pipistrellus cf. hesperidus; specimen voucher: OTBA03-20130220,Uganda,Bat coronavirus
+PREDICT/PDF-2180,KX574227.1,29642,Pipistrellus cf. hesperidus; specimen voucher: OTBA03-20130220,Uganda,Bat coronavirus
+A98,OQ786862.1,30215,,,Merbecovirus sp.
+A96,OQ786861.1,30340,,,Merbecovirus sp.
+A97,OQ786860.1,30326,,,Merbecovirus sp.
+A100,OQ786859.1,30335,,,Merbecovirus sp.
+Camargue_bat_2024_01,PX975258.1,30256,Pipistrellus pipistrellus,France: Camargue,Merbecovirus sp.
+BtCoV/16227-10/P.aur/DK/2020,PP883548.1,29626,Plecotus auritus,Denmark,Merbecovirus sp.
+BtCoV/16227-9/P.aur/DK/2020,PP883547.1,29802,Plecotus auritus,Denmark: Almindingen,Merbecovirus sp.
+Ej-CoV-3,LC663783.1,29986,Eptesicus japonensis,Japan: Nagano,Merbecovirus sp.
+EjCoV-3,LC706865.1,30085,Eptesicus japonensis,Japan,Merbecovirus sp.
+VsCoV-a7,LC706864.1,29736,Vespertilio sinensis,Japan,Merbecovirus sp.
+VsCoV-kj15,LC706863.1,30263,Vespertilio sinensis,Japan,Merbecovirus sp.
+HKU5-1 LMH03f,NC_009020.1,30482,bat,China: Guangdong province,Pipistrellus bat coronavirus HKU5
+HKU4-1 B04f,NC_009019.1,30286,bat,China: Guangdong province,Tylonycteris bat coronavirus HKU4
+HP0060_1Y,PV953138.1,29842,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0060_1G,PV953137.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0059_1G,PV953136.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0058_1G,PV953135.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0055_1G,PV953134.1,29919,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0050_1G,PV953133.1,29920,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0047_1G,PV953132.1,29902,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0045_1G,PV953131.1,29920,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0038_1G,PV953130.1,29880,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0037_1G,PV953129.1,29914,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0035_1G,PV953128.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0034_1G,PV953127.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0033_1G,PV953126.1,29920,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0024_1G,PV953125.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0023_1G,PV953124.1,29908,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0022_1G,PV953123.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0020_1G,PV953122.1,29890,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0018_1G,PV953121.1,29919,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0016_1G,PV953120.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0012_1G,PV953119.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0011_1G,PV953118.1,29901,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0046_1G,PV953117.1,29905,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+HP0009_1G,PV953116.1,29777,Erinaceus amurensis,China: Beijing,Erinaceus hedgehog coronavirus HKU31
+Rs13,MK907287.1,29951,Erinaceus amurensis,China,Erinaceus hedgehog coronavirus HKU31
+F6,MK907286.1,29951,Erinaceus amurensis,China,Erinaceus hedgehog coronavirus HKU31
+B24-268G,PV533968.1,30434,Pipistrellus abramus; male,South Korea,Pipistrellus bat coronavirus HKU5
+Erinaceus/FR/22-7137/2022/complete genome,PQ869635.1,30092,Erinaceus europaeus,France,Hedgehog coronavirus 1
+Erinaceus/FR/22-3151/2023/complete genome,PQ869634.1,30105,Erinaceus europaeus,France,Hedgehog coronavirus 1
+bCoV/Erinaceus/Poland/J64/2021,PP721362.1,30195,Erinaceus europaeus,Poland,Hedgehog coronavirus 1
+bCoV/Erinaceus/Poland/J24/2020,PP721361.1,29743,Erinaceus europaeus,Poland,Hedgehog coronavirus 1
+WZ_Pi.abramus_betacorona_2,OQ715761.1,30405,Pipistrellus abramus,China: Wenzhou,Pipistrellus bat coronavirus HKU5
+HeB-MO1,OM451213.1,29920,amur hedgehog,China,Erinaceus hedgehog coronavirus HKU31
+HeN-F3,OM451212.1,29858,amur hedgehog,China,Erinaceus hedgehog coronavirus HKU31
+LMH03f,EF065509.1,30482,bat,China: Guangdong province,Pipistrellus bat coronavirus HKU5
+B04f,EF065505.1,30286,bat,China: Guangdong province,Tylonycteris bat coronavirus HKU4
+SM3A,MW218395.1,30248,Tylonycteris pachypus,Hong Kong,Tylonycteris bat coronavirus HKU4
+YD13403,MH002342.1,30529,,China,Pipistrellus bat coronavirus HKU5
+BY140562,MH002341.1,30480,,China,Pipistrellus bat coronavirus HKU5
+BY140535,MH002340.1,30494,,China,Pipistrellus bat coronavirus HKU5
+SZ140324,MH002339.1,30280,,China,Tylonycteris bat coronavirus HKU4
+CZ07,MH002338.1,30252,,China,Tylonycteris bat coronavirus HKU4
+CZ01,MH002337.1,30255,,China,Tylonycteris bat coronavirus HKU4
+Hedgehog coronavirus 1,MK679660.1,30172,Erinaceus europaeus,United Kingdom,Hedgehog coronavirus 1
+5-129B,OQ401251.1,30018,Plecotus auritus,United Kingdom,Merbecovirus sp. PaGB01
+NL140462,KX442565.1,30497,Hypsugo pulveratus,China,Hypsugo bat coronavirus HKU25
+YD131305,KX442564.1,30498,Hypsugo pulveratus,China,Hypsugo bat coronavirus HKU25
+HCoV-EMC,NC_019843.3,30119,Homo sapiens,,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Kenya/C1272/2018,MH734115.1,30033,Camelus dromedarius,Kenya,Middle East respiratory syndrome-related coronavirus
+MERS-CoV camel/Burkina Faso/CIRAD-HKU434/2015,MG923470.1,29423,Camelus dromedarius,Burkina Faso,Middle East respiratory syndrome-related coronavirus
+Riyadh_5_2013,KJ156944.1,30055,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+Wadi-Ad-Dawasir_1_2013,KJ156881.1,30055,Homo sapiens,Saudi Arabia,Middle East respiratory syndrome-related coronavirus
+BY140568,MN611520.1,30511,Pipistrellus abramus,China,Pipistrellus abramus bat coronavirus HKU5-related
+GZ131656,MN611519.1,30224,Tylonycteris pachypus,China,Tylonycteris pachypus bat coronavirus HKU4-related
+Wuhan-Hu-1,NC_045512.2,29903,Homo sapiens,China,Severe acute respiratory syndrome coronavirus 2
+RaTG13,MN996532.2,29855,Rhinolophus affinis,China,Bat coronavirus RaTG13
+Tor2,NC_004718.3,29751,Homo sapiens; patient #2 with severe acute respiratory syndrome (SARS),Canada: Toronto,SARS coronavirus Tor2
+SZ3,AY304486.1,29741,,Hong Kong,Civet SARS CoV SZ3/2003
+MBC132,PP928422.1,30024,,Spain,Betacoronavirus England 1
+England 1,NC_038294.1,30111,Homo sapiens,United Kingdom,Betacoronavirus England 1
+ErinaceusCoV/2012-174/GER/2012,NC_039207.1,30148,Erinaceus europaeus,Germany,Betacoronavirus Erinaceus/VMC/DEU/2012
+BtTp-GX2012,KJ473822.1,30247,Tylonycteris pachypus,China,BtTp-BetaCoV/GX2012
+BtPa-GD2013,KJ473820.1,30480,Pipistrellus abramus,China,BtPa-BetaCoV/GD2013
+BtVs-BetaCoV/SC2013,KJ473821.1,30423,Vespertilio superans,China,BtVs-BetaCoV/SC2013
+Neoromicia/PML-PHE1/RSA/2011,KC869678.4,30111,Neoromicia capensis,South Africa,Coronavirus Neoromicia/PML-PHE1/RSA/2011
+Jordan-N3/2012,KJ614529.1,30094,,,Human betacoronavirus 2c Jordan-N3/2012
+ErinaceusCoV/2012-216/GER/2012,KC545386.1,30175,Erinaceus europaeus,Germany,Betacoronavirus Erinaceus/VMC/DEU/2012
+ErinaceusCoV/2012-174/GER/2012,KC545383.1,30148,Erinaceus europaeus,Germany,Betacoronavirus Erinaceus/VMC/DEU/2012
+England 1,KC164505.2,30111,Homo sapiens,United Kingdom,Betacoronavirus England 1
+England/Qatar/2012,KC667074.1,30112,Homo sapiens,United Kingdom: England,Human betacoronavirus 2c England-Qatar/2012
+Jordan-N3/2012,KC776174.1,30030,Homo sapiens,Jordan,Human betacoronavirus 2c Jordan-N3/2012
+HCoV-EMC,JX869059.2,30119,Homo sapiens,,Human betacoronavirus 2c EMC/2012
+BtCoV/133/2005,DQ648794.1,30307,,,Bat coronavirus (BtCoV/133/2005)
+TT07f,EF065512.1,30487,bat,China: Guangdong province,Bat coronavirus HKU5-5
+TT06f,EF065511.1,30488,bat,China: Guangdong province,Bat coronavirus HKU5-3
+TT03f,EF065510.1,30488,bat,China: Guangdong province,Bat coronavirus HKU5-2
+LMH1f,EF065508.1,30316,bat,China: Guangdong province,Bat coronavirus HKU4-4
+B07f,EF065507.1,30286,bat,China: Guangdong province,Bat coronavirus HKU4-3
+B05f,EF065506.1,30286,bat,China: Guangdong province,Bat coronavirus HKU4-2
+EriCoV/H.auritus_27/Italy/2022,PX905642.1,30481,Hemiechinus auritus,Italy,Betacoronavirus erinacei
+Sequence 17 from Patent WO2021204998,MQ250826.1,29903,,,Severe acute respiratory syndrome-related coronavirus
+TPA_asm,BK068617.1,32725,,,synthetic construct
+BtCoV/P.nathusii/NL/2018-413.5,OQ405401.1,30139,Pipistrellus_nathusii,Netherlands,Betacoronavirus sp.

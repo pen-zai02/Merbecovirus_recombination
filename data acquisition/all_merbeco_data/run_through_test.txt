@@ -1,0 +1,14 @@
+mafft --auto dna_test.fasta > aligned_dna_test.fasta && \
+python3 01_clean_fasta_test.py aligned_dna_test.fasta > cleaned_dna_test.fasta && \
+trimal -in cleaned_dna_test.fasta -out trimmed_dna_test.fasta -htmlout /dev/null -gt 0.1 && \
+iqtree -s trimmed_dna_test.fasta -nt AUTO -mem 4G -m GTR -bb 1000
+
+
+grep -c "^>" sequence_less_mers.fasta
+mafft --auto sequence_less_mers.fasta > aligned_all_seq.fasta
+python3 02_clean_fasta_test.py  aligned_all_seq.fasta > cleaned_all_seq.fasta
+trimal -in cleaned_all_seq.fasta -out trimmed_all_seq.fasta -htmlout /dev/null -gt 0.1
+
+for log saving:
+script -f run_log.txt
+exit
