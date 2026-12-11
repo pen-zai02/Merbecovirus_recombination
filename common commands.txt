@@ -1,0 +1,34 @@
+# ================= 1. Git 常用同步指令 =================
+# 拉取远程最新代码（建议每次修改前先执行，避免冲突）
+git pull origin main
+
+git pull
+
+# 查看当前工作区修改状态
+git status
+
+# 将所有修改过的文件添加到暂存区
+git add .
+
+# 提交暂存区的改动到本地仓库，并附上说明
+git commit -m "update"
+
+# 推送本地提交到远程仓库（首次推送可加 -u 参数，如 git push -u origin main）
+git push origin main
+
+git push
+
+
+# ================= 2. 统计 FASTA 序列条数 =================
+
+# 逐个列出当前目录下所有 .fasta 文件各自的序列条数
+grep -c "^>" *.fasta
+
+# 方法一：grep 统计以 ">" 开头的标题行数量（最常用、最快）
+grep -c "^>" input.fasta
+
+# 方法二：awk 统计（支持同时处理多个文件，或用于后续复杂过滤）
+awk '/^>/ {count++} END {print count}' input.fasta
+
+# （附）统计压缩格式 (.fa.gz / .fasta.gz) 的序列条数
+zgrep -c "^>" input.fasta.gz
